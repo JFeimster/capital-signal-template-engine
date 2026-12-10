@@ -1,0 +1,228 @@
+{
+  "brand": {
+    "name": "Moonshine Capital",
+    "background": "#050505",
+    "accent": "#00FF66",
+    "foreground": "#FFFFFF",
+    "secondary": "#111111",
+    "font": "Arial"
+  },
+  "assets": [
+    {
+      "id": "logo",
+      "name": "Primary dark logo",
+      "path": "assets/logo.webp",
+      "source": "square_logo_on_a_solid_deep_black_background_a_bo.png",
+      "alpha": false,
+      "role": "logo"
+    },
+    {
+      "id": "icon",
+      "name": "Jester emblem",
+      "path": "assets/icon.webp",
+      "source": "a_bold_vector_style_app_icon_on_a_black_background.png",
+      "alpha": false,
+      "role": "logo"
+    },
+    {
+      "id": "wordmark",
+      "name": "Horizontal wordmark",
+      "path": "assets/wordmark.webp",
+      "source": "a_clean_graphic_logo_on_a_solid_black_background.png",
+      "alpha": false,
+      "role": "logo"
+    },
+    {
+      "id": "lockup",
+      "name": "Horizontal logo",
+      "path": "assets/lockup.webp",
+      "source": "has_watermark.png",
+      "alpha": false,
+      "role": "logo"
+    },
+    {
+      "id": "light",
+      "name": "Light logo",
+      "path": "assets/light.webp",
+      "source": "a_crisp_vector_style_logo_on_a_white_background_t.png",
+      "alpha": false,
+      "role": "logo"
+    },
+    {
+      "id": "heritage",
+      "name": "Heritage logo",
+      "path": "assets/heritage.webp",
+      "source": "a_highly_detailed_vibrant_neon_style_vector_illus.png",
+      "alpha": false,
+      "role": "logo"
+    },
+    {
+      "id": "founder",
+      "name": "Founder headshot",
+      "path": "assets/founder.webp",
+      "source": "confident_bearded_studio_portrait.png",
+      "alpha": false,
+      "role": "portrait"
+    },
+    {
+      "id": "editorial",
+      "name": "Founder editorial",
+      "path": "assets/editorial.webp",
+      "source": "cinematic_portrait_in_a_warm_modern_lounge.png",
+      "alpha": false,
+      "role": "portrait"
+    },
+    {
+      "id": "cutout",
+      "name": "Founder cutout",
+      "path": "assets/cutout.png",
+      "source": "a_high_resolution_cutout_portrait_on_a_transparent.png",
+      "alpha": true,
+      "role": "portrait"
+    },
+    {
+      "id": "original",
+      "name": "Original heritage artwork",
+      "path": "assets/original.webp",
+      "source": "DALL E-Logo for Moonshine Capital.png",
+      "alpha": false,
+      "role": "logo"
+    },
+    {
+      "id": "cover-reference",
+      "name": "Cover Reference",
+      "path": "assets/cover-reference.webp",
+      "source": "wide_cinematic_banner_dark_grayscale_mountain_la.png",
+      "role": "reference"
+    },
+    {
+      "id": "content-reference",
+      "name": "Content Reference",
+      "path": "assets/content-reference.webp",
+      "source": "promotional_social_media_graphic_dark_moody_back.png",
+      "role": "reference"
+    },
+    {
+      "id": "funding-reference",
+      "name": "Funding Reference",
+      "path": "assets/funding-reference.webp",
+      "source": "infographic_poster_dark_black_charcoal_backgroun.png",
+      "role": "reference"
+    }
+  ],
+  "platforms": [
+    {
+      "id": "social",
+      "name": "Social landscape",
+      "width": 1200,
+      "height": 628
+    },
+    {
+      "id": "square",
+      "name": "Square post",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "id": "portrait",
+      "name": "Portrait feed",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "id": "thumbnail",
+      "name": "YouTube thumbnail",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "story",
+      "name": "Vertical story",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook cover",
+      "width": 820,
+      "height": 360
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn company cover",
+      "width": 1128,
+      "height": 191
+    },
+    {
+      "id": "personal",
+      "name": "LinkedIn founder cover",
+      "width": 1584,
+      "height": 396
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube channel cover",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": "x",
+      "name": "X header",
+      "width": 1500,
+      "height": 500
+    },
+    {
+      "id": "og",
+      "name": "Open Graph",
+      "width": 1200,
+      "height": 630
+    }
+  ],
+  "templates": [
+    {
+      "id": "editorial",
+      "name": "Editorial content",
+      "category": "INSIGHTS / RESOURCES",
+      "headline": "Better tools. Better moves.",
+      "subtitle": "Build a smarter business funding operation.",
+      "cta": "Explore the toolkit",
+      "image": "none"
+    },
+    {
+      "id": "cover",
+      "name": "Brand cover",
+      "category": "MOONSHINE CAPITAL",
+      "headline": "Capital. Connections. Opportunity.",
+      "subtitle": "Funding, technology and partnerships.",
+      "cta": "",
+      "image": "none"
+    },
+    {
+      "id": "product",
+      "name": "Product showcase",
+      "category": "FINTECH / TOOLS",
+      "headline": "Tools built for better decisions.",
+      "subtitle": "Explore practical tools for your funding workflow.",
+      "cta": "Explore the tools",
+      "image": "none"
+    },
+    {
+      "id": "funding",
+      "name": "Funding offer",
+      "category": "BUSINESS FUNDING",
+      "headline": "Your business. Your next move.",
+      "subtitle": "Explore financing options through our provider network.",
+      "cta": "Explore funding",
+      "image": "none"
+    },
+    {
+      "id": "partner",
+      "name": "Partner recruitment",
+      "category": "PARTNER NETWORK",
+      "headline": "Build. Partner. Grow.",
+      "subtitle": "Connect with a network built for independent operators.",
+      "cta": "Explore partnerships",
+      "image": "cutout"
+    }
+  ]
+}

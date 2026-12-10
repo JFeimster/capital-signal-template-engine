@@ -1,0 +1,17 @@
+/archive/
+/exports/
+/capital-signal-template-engine*/
+/capital-signal-studio*.html
+/capital-signal-*.zip
+/capital-signal-editorial-*.png
+/capital-signal-example*.png
+/campaign.json
+/bootstrap-capital-signal.ps1
+/.vercel/
+/.env*
+/node_modules/
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store
+/.git/

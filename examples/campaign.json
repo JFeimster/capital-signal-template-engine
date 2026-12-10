@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "template": "editorial",
+  "platform": "social",
+  "category": "INSIGHTS / RESOURCES",
+  "headline": "AI tools for business funding",
+  "subtitle": "Build a smarter business funding operation.",
+  "cta": "Explore the toolkit",
+  "url": "",
+  "logo": "lockup",
+  "image": "none",
+  "fit": "cover",
+  "accent": "#00ff66",
+  "scale": "100",
+  "position": "50",
+  "customImage": null
+}
