@@ -1,3 +1,5 @@
+<img width="1200" height="825" alt="site-preview" src="https://github.com/user-attachments/assets/fd4d367b-9cda-46bb-bc1b-7054e154a203" />
+
 # Capital Signal Studio — Phase 1
 
 A dependency-free, local-first marketing graphic generator for Moonshine Capital.
