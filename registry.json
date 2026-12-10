@@ -223,6 +223,60 @@
       "subtitle": "Connect with a network built for independent operators.",
       "cta": "Explore partnerships",
       "image": "cutout"
+    },
+    {
+      "id": "insight",
+      "name": "Founder insights",
+      "category": "FOUNDER / PERSPECTIVE",
+      "headline": "Better decisions start with better questions.",
+      "subtitle": "Your perspective, in your own words.",
+      "cta": "Read more",
+      "image": "cutout"
+    },
+    {
+      "id": "video",
+      "name": "Video thumbnails",
+      "category": "MOONSHINE CAPITAL TV",
+      "headline": "What actually helps?",
+      "subtitle": "Practical insights for funding professionals.",
+      "cta": "Watch now",
+      "image": "cutout"
+    },
+    {
+      "id": "carousel",
+      "name": "Educational carousels",
+      "category": "FIELD GUIDE",
+      "headline": "Make your next move.",
+      "subtitle": "Start with the basics.",
+      "cta": "Swipe to learn",
+      "image": "none"
+    },
+    {
+      "id": "case",
+      "name": "Case studies",
+      "category": "CASE STUDY",
+      "headline": "From challenge to outcome.",
+      "subtitle": "Add a verified outcome and supporting context.",
+      "cta": "Read the story",
+      "image": "none"
+    },
+    {
+      "id": "event",
+      "name": "Event promotions",
+      "category": "EVENT / TRAINING",
+      "headline": "Build your next advantage.",
+      "subtitle": "Add the date, time and event details.",
+      "cta": "Register",
+      "image": "none"
+    },
+    {
+      "id": "publication",
+      "name": "Publication headers",
+      "category": "THE FUNDING AGENCY BLUEPRINT",
+      "headline": "The Funding Agency Blueprint",
+      "subtitle": "Capital. Technology. Independent operators.",
+      "cta": "",
+      "image": "none"
     }
   ]
 }
