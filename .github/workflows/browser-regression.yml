@@ -40,3 +40,7 @@ jobs:
         run: |
           export CHROME_PATH="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
           npm test
+      - name: Production API health
+        if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
+        run: |
+          curl --fail --silent --show-error --max-time 15 --retry 3 --retry-all-errors https://capital-signal-template-engine.vercel.app/api/health | python -c 'import json,sys; x=json.load(sys.stdin); print(json.dumps(x)); assert x.get("status")=="ok" and x.get("renderingConfigured") is True'
