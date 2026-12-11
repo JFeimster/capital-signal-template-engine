@@ -1,10 +1,14 @@
 name: Browser regression
 on: [push, workflow_dispatch]
+permissions:
+  contents: read
 jobs:
   browser:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -16,7 +20,23 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm install
-      - run: npm test
+      - name: Install locked dependencies or bootstrap lockfile
+        run: |
+          if [ -f package-lock.json ]; then npm ci --ignore-scripts; else npm install --ignore-scripts; fi
+          echo 'LOCKFILE_START'
+          base64 -w 76 package-lock.json
+          echo 'LOCKFILE_END'
+      - name: Audit production dependencies
+        run: npm audit --omit=dev --audit-level=moderate
+      - name: Test bundled headless Chromium
+        if: ${{ !cancelled() }}
         env:
-          CHROME_PATH: /usr/bin/google-chrome
+          RENDER_DEBUG: '1'
+        run: npm test
+      - name: Test installed Chromium
+        if: ${{ !cancelled() }}
+        env:
+          RENDER_DEBUG: '1'
+        run: |
+          export CHROME_PATH="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          npm test

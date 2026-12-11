@@ -7,7 +7,7 @@
   "functions": {
     "api/*.js": {
       "maxDuration": 60,
-      "includeFiles": "{index.html,registry.js,registry.json,app.js}"
+      "includeFiles": "{index.html,registry.js,registry.json,app.js,node_modules/@sparticuz/chromium/bin/**}"
     }
   }
 }
