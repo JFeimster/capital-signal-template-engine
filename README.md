@@ -176,3 +176,6 @@ GitHub Issues is the canonical development tracker. Each remaining integration h
 Capital Signal Studio is a deterministic creative production tool, not an AI image generator or a freeform design editor. Browser campaign history and custom assets are device-local; there is no shared account database. Server-side fonts may differ from desktop fonts. Binary rendering responses are not hosted asset URLs. Review graphics, destination links, financing claims and platform crops before publication. No automatic publishing is implemented.
 
 Built for the Moonshine Capital ecosystem.
+
+## Conversational creative automation (Phase 5D)
+See [ChatGPT Action and local MCP setup](integrations/CONVERSATIONAL.md) and the [self-contained GPT Action schema](api-contract/gpt-actions.json). The existing rendering API remains unchanged. Installation and live client acceptance are separate steps.

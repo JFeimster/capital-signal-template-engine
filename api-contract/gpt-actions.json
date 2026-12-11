@@ -1,0 +1,204 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Capital Signal Studio GPT Actions",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://capital-signal-template-engine.vercel.app"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    },
+    "schemas": {
+      "Content": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "title",
+          "url"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "article",
+              "newsletter",
+              "video",
+              "offer",
+              "community"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 220
+          },
+          "url": {
+            "type": "string",
+            "maxLength": 1000,
+            "description": "Approved absolute HTTP(S) destination; metadata only"
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "category": {
+            "type": "string",
+            "maxLength": 70
+          },
+          "cta": {
+            "type": "string",
+            "maxLength": 70
+          },
+          "campaignName": {
+            "type": "string",
+            "maxLength": 220
+          },
+          "campaignId": {
+            "type": "string",
+            "maxLength": 100
+          },
+          "format": {
+            "type": "string",
+            "enum": [
+              "jpeg",
+              "png"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "security": [
+    {
+      "bearerAuth": []
+    }
+  ],
+  "paths": {
+    "/api/campaign-action": {
+      "post": {
+        "operationId": "campaignAction",
+        "summary": "Compile or render approved content into downloadable campaign files",
+        "description": "Use mode plan first. For single or batch, require explicit user authorization and set confirmed true. Images are packaged in a ZIP, never published. For single choose a channel from the plan.",
+        "x-openai-isConsequential": true,
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "mode",
+                  "content"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "mode": {
+                    "type": "string",
+                    "enum": [
+                      "plan",
+                      "single",
+                      "batch"
+                    ]
+                  },
+                  "content": {
+                    "$ref": "#/components/schemas/Content"
+                  },
+                  "channel": {
+                    "type": "string",
+                    "description": "Output channel from the plan; single mode only"
+                  },
+                  "confirmed": {
+                    "type": "boolean",
+                    "description": "True only when the user explicitly authorizes rendering"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Compiled request or downloadable ZIP",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "string",
+                      "enum": [
+                        "planned",
+                        "rendered"
+                      ]
+                    },
+                    "request": {
+                      "type": "object",
+                      "additionalProperties": true
+                    },
+                    "outputs": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    },
+                    "openaiFileResponse": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "name",
+                          "mime_type",
+                          "content"
+                        ],
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "mime_type": {
+                            "type": "string"
+                          },
+                          "content": {
+                            "type": "string",
+                            "format": "byte"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid payload or confirmation missing"
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "413": {
+            "description": "Payload or ZIP too large"
+          },
+          "429": {
+            "description": "Renderer busy"
+          },
+          "500": {
+            "description": "Rendering error"
+          },
+          "503": {
+            "description": "API key not configured"
+          }
+        }
+      }
+    }
+  }
+}
