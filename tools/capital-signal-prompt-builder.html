@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Capital Signal Studio | Campaign Prompt Builder</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,Arial,sans-serif;background:#0b1010;color:#f4f7f4}*{box-sizing:border-box}body{margin:0}header{background:#111a15;border-bottom:1px solid #334337;padding:24px max(20px,calc((100vw - 1080px)/2))}h1{margin:8px 0;font-size:clamp(26px,4vw,42px)}header small{color:#65ff78;letter-spacing:.15em}p,.muted{color:#b0bdb3}main{max-width:1080px;margin:24px auto;padding:0 20px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.panel{background:#151e18;border:1px solid #304334;border-radius:14px;padding:20px}label{display:block;font-size:13px;font-weight:700;color:#b9ddc0;margin:14px 0 6px}input,textarea,select{width:100%;border:1px solid #49604d;background:#0d1510;color:white;border-radius:8px;padding:11px;font:inherit}textarea{min-height:80px}button{border:0;background:#60ff72;color:#07140a;padding:12px 16px;border-radius:8px;font-weight:700;cursor:pointer;margin:12px 10px 0 0}button.secondary{background:#2b3d30;color:white}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0a120d;border:1px solid #2e3d32;border-radius:10px;padding:18px;line-height:1.5;font-size:13px}.warning{color:#ffdb8d}@media(max-width:750px){.grid{grid-template-columns:1fr}}
+</style></head><body>
+<header><small>MOONSHINE CAPITAL / CAPITAL SIGNAL STUDIO</small><h1>Campaign Prompt Builder</h1><p>Choose a category and campaign preset, customize the brief, then compile through your connected Studio plugin. Rendering and publishing require separate authorization.</p></header>
+<main><div class="grid"><section class="panel">
+<label for="category">Campaign category</label><select id="category"></select>
+<label for="preset">Campaign preset</label><select id="preset"></select>
+<label for="type">Content type</label><select id="type"><option>offer</option><option>article</option><option>newsletter</option><option>video</option><option>community</option></select>
+<label for="headline">Headline</label><input id="headline">
+<label for="description">Description</label><textarea id="description"></textarea>
+<label for="audience">Target audience</label><input id="audience">
+<label for="cta">CTA</label><input id="cta">
+<label for="destination">Destination URL</label><input id="destination" type="url" placeholder="https://...">
+<label for="channels">Suggested distribution channels</label><input id="channels" value="LinkedIn, Facebook, Instagram, Email">
+<label for="notes">Additional instructions</label><textarea id="notes" placeholder="Tone, restrictions, additional context"></textarea>
+<button id="reset" class="secondary">Reset preset</button>
+</section><section class="panel"><h2>Generated Studio prompt</h2><p class="muted">Compile only. Verify destination and compliance before any rendering or distribution.</p><pre id="prompt"></pre><button id="copy">Copy prompt</button><button id="download" class="secondary">Save prompt (.txt)</button><p id="status" class="warning"></p></section></div></main>
+<script>
+let data=[],selected=null;
+const el=id=>document.getElementById(id);
+const fields=['headline','description','audience','cta'];
+function renderCategories(){const cats=[...new Set(data.map(x=>x.category))];const names={'affiliate':'Affiliate Recruitment','funding':'Business Funding','broker':'Broker Partnerships','newsletter':'Newsletters','video':'Video Marketing','lead-magnet':'Lead Magnets','community':'Community','event':'Events','product':'Product Promotions','education':'Education'};el('category').replaceChildren(...cats.map(c=>new Option(names[c]||c,c)));renderPresets();}
+function renderPresets(){const list=data.filter(x=>x.category===el('category').value);el('preset').replaceChildren(...list.map(x=>new Option(x.name+' — '+x.headline,x.id)));loadPreset();}
+function loadPreset(){selected=data.find(x=>x.id===el('preset').value);if(!selected)return;fields.forEach(k=>el(k).value=selected[k]||'');el('type').value=selected.type;el('destination').value=selected.url||'';el('notes').value='';update();}
+function makePrompt(){return ['Use Capital Signal Studio to compile a Moonshine Capital campaign.','', 'Campaign ID: '+selected.id,'Campaign type: '+el('type').value,'Category: '+el('category').selectedOptions[0].text,'Preset: '+selected.name,'Headline: '+el('headline').value,'Description: '+el('description').value,'Audience: '+el('audience').value,'CTA: '+el('cta').value,'Destination: '+(el('destination').value||'[VERIFY LANDING PAGE BEFORE DISTRIBUTION]'),'Suggested distribution channels: '+el('channels').value,'Requested outputs: landscape offer, portrait feed, vertical story','Additional instructions: '+(el('notes').value||'None'),'', 'Use existing approved Moonshine Capital branding and production templates. Confirm supported formats and templates from the actual engine. Present compiled campaign, copy, compliance considerations and available outputs. Do not render, publish, distribute or spend credits until separately authorized. Avoid guaranteed approvals or income claims.'].join('\n');}
+function update(){if(!selected)return;el('prompt').textContent=makePrompt();el('status').textContent=el('destination').value?'Verify the destination before distribution.':'Destination missing; provide and verify before distribution.';}
+el('category').onchange=renderPresets;el('preset').onchange=loadPreset;document.querySelectorAll('input,textarea,select').forEach(n=>n.addEventListener('input',update));el('reset').onclick=loadPreset;
+el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(makePrompt());el('status').textContent='Prompt copied.'}catch(e){el('status').textContent='Clipboard unavailable: select and copy the prompt above.'}};
+el('download').onclick=()=>{const b=new Blob([makePrompt()],{type:'text/plain'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=selected.id+'-compile-prompt.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+fetch('../campaigns/capital-signal-campaign-registry.json').then(r=>{if(!r.ok)throw Error('Registry unavailable');return r.json()}).then(r=>{data=r.campaigns;renderCategories()}).catch(e=>{el('status').textContent='Unable to load campaign registry: '+e.message});
+</script></body></html>
