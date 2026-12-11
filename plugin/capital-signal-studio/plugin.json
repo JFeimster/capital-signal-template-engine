@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "capital-signal-studio",
+  "version": "0.1.0",
+  "description": "Plan and render reviewed Moonshine Capital marketing campaigns.",
+  "author": {
+    "name": "Moonshine Capital"
+  },
+  "homepage": "https://capital-signal-template-engine.vercel.app/",
+  "repository": "https://github.com/JFeimster/capital-signal-template-engine",
+  "keywords": [
+    "creative",
+    "marketing",
+    "campaign",
+    "funding",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Capital Signal Studio",
+        "shortDescription": "Branded campaign graphics",
+        "longDescription": "Compile approved content into campaign plans and render PNG, JPEG or ZIP files using the existing Capital Signal Studio engine. Review before rendering. Never publishes content.",
+        "developerName": "Moonshine Capital",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Plan a campaign from my approved article.",
+          "Create a newsletter distribution pack.",
+          "Render a single approved campaign graphic."
+        ],
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg",
+        "brandColor": "#00FF66",
+        "brandColorDark": "#00FF66"
+      }
+    }
+  }
+}

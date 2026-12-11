@@ -40,3 +40,15 @@ jobs:
         if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
         run: |
           curl --fail --silent --show-error --max-time 15 --retry 3 --retry-all-errors https://capital-signal-template-engine.vercel.app/api/health | python -c 'import json,sys; x=json.load(sys.stdin); print(json.dumps(x)); assert x.get("status")=="ok" and x.get("renderingConfigured") is True'
+      - name: Verify remote MCP fails closed
+        if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
+        run: |
+          code=$(curl --silent --show-error --max-time 15 -o /tmp/mcp-denial.json -w '%{http_code}' -X POST https://capital-signal-template-engine.vercel.app/api/mcp -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' --data '{"jsonrpc":"2.0","id":1,"method":"tools/list"}')
+          test "$code" = 401
+      - name: Validate and package portable plugin
+        run: python scripts/package-plugin.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: capital-signal-studio-plugin
+          path: dist/capital-signal-studio-plugin.zip
+          if-no-files-found: error

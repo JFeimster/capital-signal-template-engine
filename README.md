@@ -178,4 +178,4 @@ Capital Signal Studio is a deterministic creative production tool, not an AI ima
 Built for the Moonshine Capital ecosystem.
 
 ## Conversational creative automation (Phase 5D)
-See [ChatGPT Action and local MCP setup](integrations/CONVERSATIONAL.md) and the [self-contained GPT Action schema](api-contract/gpt-actions.json). The existing rendering API remains unchanged. Installation and live client acceptance are separate steps.
+Plugin-first: see [private plugin setup](integrations/PLUGIN.md), [portable package source](plugin/capital-signal-studio/), and [Issue #3](https://github.com/JFeimster/capital-signal-template-engine/issues/3). Existing API, Action and local MCP remain unchanged. Registration and live client acceptance are separate steps.

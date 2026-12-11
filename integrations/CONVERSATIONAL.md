@@ -1,4 +1,6 @@
-# Phase 5D — Conversational creative automation
+# Legacy conversational integration
+
+**Superseded for new ChatGPT integrations:** see [the private plugin guide](PLUGIN.md). Action and local stdio remain available.
 
 ## Choose the transport
 
