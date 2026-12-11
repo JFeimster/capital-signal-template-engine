@@ -1,0 +1,268 @@
+{
+  "schema_version": "1.1.0",
+  "note": "Planning presets only. No automatic render or publication. Destination URLs must be verified; channels are suggestions, not native engine capabilities.",
+  "categories": [
+    {
+      "id": "affiliate",
+      "label": "Affiliate Recruitment"
+    },
+    {
+      "id": "funding",
+      "label": "Business Funding"
+    },
+    {
+      "id": "broker",
+      "label": "Broker Partnerships"
+    },
+    {
+      "id": "newsletter",
+      "label": "Newsletters"
+    },
+    {
+      "id": "video",
+      "label": "Video Marketing"
+    },
+    {
+      "id": "lead-magnet",
+      "label": "Lead Magnets"
+    },
+    {
+      "id": "community",
+      "label": "Community"
+    },
+    {
+      "id": "event",
+      "label": "Events"
+    },
+    {
+      "id": "product",
+      "label": "Product Promotions"
+    },
+    {
+      "id": "education",
+      "label": "Education"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "cs-01",
+      "category": "affiliate",
+      "name": "Direct affiliate recruitment",
+      "headline": "Your Network Is an Untapped Revenue Stream",
+      "description": "Connect business owners with capital-access solutions and earn eligible referral commissions through Moonshine Capital.",
+      "audience": "Independent entrepreneurs and referral professionals",
+      "cta": "Become a Funding Partner",
+      "url": "https://join.distilledfunding.com/",
+      "type": "offer"
+    },
+    {
+      "id": "cs-02",
+      "category": "affiliate",
+      "name": "Educational recruitment",
+      "headline": "How to Build an AI-Powered Funding Agency",
+      "description": "Explore the systems, funding partners, and AI workflows behind an independent funding agency.",
+      "audience": "AI entrepreneurs, agency owners and aspiring brokers",
+      "cta": "Get the Agency Blueprint",
+      "url": "",
+      "type": "newsletter"
+    },
+    {
+      "id": "cs-03",
+      "category": "affiliate",
+      "name": "Veteran entrepreneurship",
+      "headline": "Your Next Mission Doesn't Require a Uniform",
+      "description": "Apply leadership, discipline and relationship-building skills to entrepreneurship.",
+      "audience": "Veterans and transitioning service members",
+      "cta": "Explore the Opportunity",
+      "url": "https://join.distilledfunding.com/",
+      "type": "offer"
+    },
+    {
+      "id": "cs-04",
+      "category": "affiliate",
+      "name": "Broker network expansion",
+      "headline": "Stop Letting Declined Deals Die",
+      "description": "Expand your funding network and explore additional financing options for underserved business clients.",
+      "audience": "Commercial finance brokers and ISOs",
+      "cta": "Expand Your Funding Network",
+      "url": "https://join.distilledfunding.com/",
+      "type": "offer"
+    },
+    {
+      "id": "cs-05",
+      "category": "affiliate",
+      "name": "Community growth",
+      "headline": "Build With Other Capital Operators",
+      "description": "Connect with entrepreneurs exploring funding, partnerships, AI and agency growth.",
+      "audience": "Entrepreneurs and referral professionals",
+      "cta": "Join the Community",
+      "url": "",
+      "type": "community"
+    },
+    {
+      "id": "cs-06",
+      "category": "affiliate",
+      "name": "Aspiring brokers",
+      "headline": "Stop Applying for Jobs. Start Creating Deals.",
+      "description": "Build an independent business connecting entrepreneurs with capital.",
+      "audience": "Career changers and entrepreneurs",
+      "cta": "Become a Funding Partner",
+      "url": "https://join.distilledfunding.com/",
+      "type": "offer"
+    },
+    {
+      "id": "cs-07",
+      "category": "affiliate",
+      "name": "Professional referrals",
+      "headline": "Your Clients Need Capital. You Need Another Revenue Stream.",
+      "description": "Introduce business funding solutions to clients who need capital.",
+      "audience": "Accountants, consultants and business coaches",
+      "cta": "Explore Partnership Opportunities",
+      "url": "https://join.distilledfunding.com/",
+      "type": "offer"
+    },
+    {
+      "id": "cs-08",
+      "category": "affiliate",
+      "name": "Affiliate marketers",
+      "headline": "Monetize the Business Audience You've Already Built.",
+      "description": "Introduce relevant capital-access solutions to your existing audience.",
+      "audience": "Publishers and affiliate marketers",
+      "cta": "Become an Affiliate Partner",
+      "url": "https://join.distilledfunding.com/",
+      "type": "offer"
+    },
+    {
+      "id": "cs-09",
+      "category": "affiliate",
+      "name": "Real estate professionals",
+      "headline": "Not Every Deal Needs a Mortgage.",
+      "description": "Explore additional funding options for business owners and investors.",
+      "audience": "Realtors and mortgage brokers",
+      "cta": "Explore Funding Partnerships",
+      "url": "https://join.distilledfunding.com/",
+      "type": "offer"
+    },
+    {
+      "id": "cs-10",
+      "category": "affiliate",
+      "name": "Side hustle",
+      "headline": "Congratulations. Your Side Hustle Has a Side Hustle.",
+      "description": "Turn business relationships into potential funding referrals.",
+      "audience": "Freelancers and independent entrepreneurs",
+      "cta": "Make Your Network Work",
+      "url": "https://join.distilledfunding.com/",
+      "type": "offer"
+    },
+    {
+      "id": "cs-11",
+      "category": "funding",
+      "name": "Working capital",
+      "headline": "Growth Doesn't Wait for a Bank Appointment.",
+      "description": "Explore business working-capital options matched to eligibility.",
+      "audience": "Established small-business owners",
+      "cta": "Explore Funding Options",
+      "url": "",
+      "type": "offer"
+    },
+    {
+      "id": "cs-12",
+      "category": "funding",
+      "name": "Funding readiness",
+      "headline": "Know Your Options Before You Apply.",
+      "description": "Understand funding readiness and next steps.",
+      "audience": "Business owners exploring capital",
+      "cta": "Assess Your Options",
+      "url": "",
+      "type": "offer"
+    },
+    {
+      "id": "cs-13",
+      "category": "broker",
+      "name": "Declined deals",
+      "headline": "A Decline Isn't Always the End of the Deal.",
+      "description": "Explore additional funding pathways for clients who do not fit a lender.",
+      "audience": "Commercial finance brokers",
+      "cta": "Explore Broker Partnerships",
+      "url": "https://join.distilledfunding.com/",
+      "type": "offer"
+    },
+    {
+      "id": "cs-14",
+      "category": "newsletter",
+      "name": "Funding Agency Blueprint",
+      "headline": "Your Funding Agency Just Got Smarter.",
+      "description": "Practical systems and AI workflows for modern funding professionals.",
+      "audience": "Solo brokers and agency builders",
+      "cta": "Read the Blueprint",
+      "url": "",
+      "type": "newsletter"
+    },
+    {
+      "id": "cs-15",
+      "category": "video",
+      "name": "Business funding explained",
+      "headline": "The Business Funding Industry, Explained.",
+      "description": "Learn how intermediaries connect businesses with capital-access solutions.",
+      "audience": "Aspiring funding partners",
+      "cta": "Watch the Training",
+      "url": "",
+      "type": "video"
+    },
+    {
+      "id": "cs-16",
+      "category": "lead-magnet",
+      "name": "Agency launch checklist",
+      "headline": "Launch Your Funding Agency With a System.",
+      "description": "A practical checklist for intake, follow-up and partner routing.",
+      "audience": "Aspiring brokers",
+      "cta": "Get the Checklist",
+      "url": "",
+      "type": "article"
+    },
+    {
+      "id": "cs-17",
+      "category": "community",
+      "name": "Capital operators",
+      "headline": "Build With Other Capital Operators.",
+      "description": "Connect with entrepreneurs exploring funding and AI operations.",
+      "audience": "Entrepreneurs and partners",
+      "cta": "Join the Community",
+      "url": "",
+      "type": "community"
+    },
+    {
+      "id": "cs-18",
+      "category": "event",
+      "name": "Networking event",
+      "headline": "Better Business Conversations Start Here.",
+      "description": "Meet operators and discuss funding, referrals and growth.",
+      "audience": "Local entrepreneurs",
+      "cta": "See Event Details",
+      "url": "",
+      "type": "community"
+    },
+    {
+      "id": "cs-19",
+      "category": "product",
+      "name": "Funding assessment",
+      "headline": "Know Your Funding Options Before You Apply.",
+      "description": "Explore a funding-readiness assessment.",
+      "audience": "Business owners",
+      "cta": "Assess Your Options",
+      "url": "",
+      "type": "offer"
+    },
+    {
+      "id": "cs-20",
+      "category": "education",
+      "name": "AI broker stack",
+      "headline": "Build an AI-Powered Loan Broker Stack.",
+      "description": "Explore intake, follow-up and research workflows.",
+      "audience": "Funding brokers and automation builders",
+      "cta": "Explore the AI Stack",
+      "url": "https://tools.distilledfunding.com/ai-loan-broker-stack",
+      "type": "article"
+    }
+  ]
+}
