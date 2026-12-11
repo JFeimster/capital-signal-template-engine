@@ -1,0 +1,1 @@
+export default function(req,res){res.setHeader('Cache-Control','no-store');return res.status(200).json({status:'ok',renderingConfigured:!!process.env.CAPITAL_SIGNAL_API_KEY,version:1})}

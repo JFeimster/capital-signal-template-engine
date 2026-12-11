@@ -1,0 +1,1 @@
+import {handler} from '../server/render.mjs';export default handler(false);

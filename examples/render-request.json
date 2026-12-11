@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "campaignName": "Article promotion",
+  "configuration": {
+    "version": 1,
+    "template": "editorial",
+    "headline": "Better tools. Better moves.",
+    "format": "jpeg"
+  },
+  "outputs": [
+    {
+      "channel": "blog",
+      "template": "editorial",
+      "platform": "og"
+    }
+  ]
+}

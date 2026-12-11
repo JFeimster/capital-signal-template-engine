@@ -1,0 +1,13 @@
+{
+  "name": "capital-signal-studio",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@sparticuz/chromium": "131.0.1",
+    "puppeteer-core": "23.8.0",
+    "fflate": "0.8.2"
+  },
+  "scripts": {
+    "test": "node --test tests/api.test.mjs"
+  }
+}
