@@ -1,268 +1,655 @@
 {
-  "schema_version": "1.1.0",
-  "note": "Planning presets only. No automatic render or publication. Destination URLs must be verified; channels are suggestions, not native engine capabilities.",
-  "categories": [
-    {
-      "id": "affiliate",
-      "label": "Affiliate Recruitment"
-    },
-    {
-      "id": "funding",
-      "label": "Business Funding"
-    },
-    {
-      "id": "broker",
-      "label": "Broker Partnerships"
-    },
-    {
-      "id": "newsletter",
-      "label": "Newsletters"
-    },
-    {
-      "id": "video",
-      "label": "Video Marketing"
-    },
-    {
-      "id": "lead-magnet",
-      "label": "Lead Magnets"
-    },
-    {
-      "id": "community",
-      "label": "Community"
-    },
-    {
-      "id": "event",
-      "label": "Events"
-    },
-    {
-      "id": "product",
-      "label": "Product Promotions"
-    },
-    {
-      "id": "education",
-      "label": "Education"
-    }
-  ],
+  "schema_version": "1.0.0",
+  "name": "Capital Signal Studio Campaign Registry",
+  "note": "Campaign planning presets. Render and publish require separate authorization.",
   "campaigns": [
     {
-      "id": "cs-01",
+      "id": "affiliate-aspiring-brokers",
       "category": "affiliate",
-      "name": "Direct affiliate recruitment",
+      "source": "adapted from uploaded Affiliate Recruitment Campaigns.md",
+      "campaign_type": "offer",
+      "headline": "Stop Applying for Jobs. Start Creating Deals.",
+      "description": "Build an independent business connecting entrepreneurs with capital.",
+      "audience": "Career changers, entrepreneurs, side hustlers",
+      "cta": "Become a Funding Partner",
+      "destination_url": "https://join.distilledfunding.com/",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "affiliate-professional-referrals",
+      "category": "affiliate",
+      "source": "adapted from uploaded Affiliate Recruitment Campaigns.md",
+      "campaign_type": "offer",
+      "headline": "Your Clients Need Capital. You Need Another Revenue Stream.",
+      "description": "Connect existing clients with business funding solutions and explore eligible referral commissions.",
+      "audience": "Accountants, consultants, insurance agents, business coaches",
+      "cta": "Explore Partnership Opportunities",
+      "destination_url": "https://join.distilledfunding.com/",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "affiliate-ai-agency",
+      "category": "affiliate",
+      "source": "adapted from uploaded Affiliate Recruitment Campaigns.md",
+      "campaign_type": "newsletter",
+      "headline": "Build a Funding Agency. Not Another Full-Time Job.",
+      "description": "Combine alternative finance, AI tools and automated workflows to build a modern funding business.",
+      "audience": "AI entrepreneurs and agency owners",
+      "cta": "Get the Agency Blueprint",
+      "destination_url": "",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "affiliate-veterans",
+      "category": "affiliate",
+      "source": "adapted from uploaded Affiliate Recruitment Campaigns.md",
+      "campaign_type": "offer",
+      "headline": "Your Next Mission Doesn’t Require a Uniform.",
+      "description": "Apply leadership, discipline and relationship-building skills to entrepreneurship.",
+      "audience": "Veterans and transitioning service members",
+      "cta": "Explore the Opportunity",
+      "destination_url": "https://join.distilledfunding.com/",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "affiliate-existing-brokers",
+      "category": "affiliate",
+      "source": "adapted from uploaded Affiliate Recruitment Campaigns.md",
+      "campaign_type": "offer",
+      "headline": "Stop Letting Declined Deals Die.",
+      "description": "Expand your funding network and explore additional solutions for underserved business clients.",
+      "audience": "Loan brokers and ISOs",
+      "cta": "Expand Your Funding Network",
+      "destination_url": "https://join.distilledfunding.com/",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "affiliate-affiliate-marketers",
+      "category": "affiliate",
+      "source": "adapted from uploaded Affiliate Recruitment Campaigns.md",
+      "campaign_type": "offer",
+      "headline": "Monetize the Business Audience You’ve Already Built.",
+      "description": "Introduce relevant capital-access solutions to your existing audience.",
+      "audience": "Publishers, creators and affiliate marketers",
+      "cta": "Become an Affiliate Partner",
+      "destination_url": "https://join.distilledfunding.com/",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "affiliate-real-estate",
+      "category": "affiliate",
+      "source": "adapted from uploaded Affiliate Recruitment Campaigns.md",
+      "campaign_type": "offer",
+      "headline": "Not Every Deal Needs a Mortgage.",
+      "description": "Explore financing options for business owners and investors beyond traditional mortgages.",
+      "audience": "Realtors, mortgage brokers and CRE professionals",
+      "cta": "Explore Funding Partnerships",
+      "destination_url": "https://join.distilledfunding.com/",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "affiliate-side-hustle",
+      "category": "affiliate",
+      "source": "adapted from uploaded Affiliate Recruitment Campaigns.md",
+      "campaign_type": "offer",
+      "headline": "Congratulations. Your Side Hustle Has a Side Hustle.",
+      "description": "Turn existing business relationships into potential funding referrals.",
+      "audience": "Gig workers and independent entrepreneurs",
+      "cta": "Make Your Network Work",
+      "destination_url": "https://join.distilledfunding.com/",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "affiliate-untapped-network",
+      "category": "affiliate",
+      "source": "new proposed concept",
+      "campaign_type": "offer",
       "headline": "Your Network Is an Untapped Revenue Stream",
       "description": "Connect business owners with capital-access solutions and earn eligible referral commissions through Moonshine Capital.",
       "audience": "Independent entrepreneurs and referral professionals",
       "cta": "Become a Funding Partner",
-      "url": "https://join.distilledfunding.com/",
-      "type": "offer"
+      "destination_url": "https://join.distilledfunding.com/",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
     },
     {
-      "id": "cs-02",
+      "id": "funding-working-capital",
+      "category": "funding",
+      "source": "new proposed concept",
+      "campaign_type": "offer",
+      "headline": "Growth Doesn’t Wait for a Bank Appointment.",
+      "description": "Explore business working-capital options matched to your needs and eligibility.",
+      "audience": "Established small-business owners",
+      "cta": "Explore Funding Options",
+      "destination_url": "",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "funding-equipment",
+      "category": "funding",
+      "source": "new proposed concept",
+      "campaign_type": "offer",
+      "headline": "The Right Equipment Shouldn’t Put Growth on Hold.",
+      "description": "Explore financing options for essential business equipment.",
+      "audience": "Operators planning equipment purchases",
+      "cta": "Explore Equipment Financing",
+      "destination_url": "",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "funding-cash-flow",
+      "category": "funding",
+      "source": "new proposed concept",
+      "campaign_type": "offer",
+      "headline": "Revenue Is Coming. Bills Are Already Here.",
+      "description": "Explore financing options that may help manage timing gaps in business cash flow.",
+      "audience": "Revenue-generating SMBs",
+      "cta": "See Funding Options",
+      "destination_url": "",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "broker-declined-deals",
+      "category": "broker",
+      "source": "new proposed concept",
+      "campaign_type": "offer",
+      "headline": "A Decline Isn’t Always the End of the Deal.",
+      "description": "Explore additional funding pathways for clients who do not fit a particular lender.",
+      "audience": "Commercial finance brokers and referral partners",
+      "cta": "Explore Broker Partnerships",
+      "destination_url": "https://join.distilledfunding.com/",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "broker-partner-stack",
+      "category": "broker",
+      "source": "new proposed concept",
+      "campaign_type": "offer",
+      "headline": "More Funding Options. Fewer Dead Ends.",
+      "description": "Build a broader partner network for different business financing needs.",
+      "audience": "Brokers, consultants and ISOs",
+      "cta": "Expand Your Network",
+      "destination_url": "https://join.distilledfunding.com/",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "newsletter-funding-blueprint",
+      "category": "newsletter",
+      "source": "new proposed concept",
+      "campaign_type": "newsletter",
+      "headline": "Your Funding Agency Just Got Smarter.",
+      "description": "Practical systems and AI workflows for modern funding professionals.",
+      "audience": "Solo brokers and agency builders",
+      "cta": "Read The Funding Agency Blueprint",
+      "destination_url": "",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "newsletter-ai-employees",
+      "category": "newsletter",
+      "source": "new proposed concept",
+      "campaign_type": "newsletter",
+      "headline": "Your Funding Agency Just Got Two AI Employees.",
+      "description": "Explore practical AI workflows for intake, follow-up and operating leverage.",
+      "audience": "Funding agency operators",
+      "cta": "Read the Edition",
+      "destination_url": "",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "video-loan-broker-training",
+      "category": "video",
+      "source": "new proposed concept",
+      "campaign_type": "video",
+      "headline": "The Business Funding Industry, Explained.",
+      "description": "Learn how funding intermediaries connect businesses with capital-access solutions.",
+      "audience": "Aspiring funding partners",
+      "cta": "Watch the Training",
+      "destination_url": "",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "lead-magnet-agency-checklist",
+      "category": "lead-magnet",
+      "source": "new proposed concept",
+      "campaign_type": "article",
+      "headline": "Launch Your Funding Agency With a System.",
+      "description": "Get a practical operating checklist for intake, follow-up and partner routing.",
+      "audience": "New and aspiring brokers",
+      "cta": "Get the Checklist",
+      "destination_url": "",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "community-capital-operators",
+      "category": "community",
+      "source": "new proposed concept",
+      "campaign_type": "community",
+      "headline": "Build With Other Capital Operators.",
+      "description": "Connect with entrepreneurs exploring funding, affiliate partnerships and AI-powered operations.",
+      "audience": "Entrepreneurs and partners",
+      "cta": "Join the Community",
+      "destination_url": "",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "event-business-conversations",
+      "category": "event",
+      "source": "new proposed concept",
+      "campaign_type": "community",
+      "headline": "Better Business Conversations Start Here.",
+      "description": "Meet other operators and discuss funding, referrals and business growth.",
+      "audience": "Local entrepreneurs and referral professionals",
+      "cta": "See Event Details",
+      "destination_url": "",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "product-fundability",
+      "category": "product",
+      "source": "new proposed concept",
+      "campaign_type": "offer",
+      "headline": "Know Your Funding Options Before You Apply.",
+      "description": "Explore a practical funding-readiness assessment and next steps.",
+      "audience": "Business owners exploring capital",
+      "cta": "Assess Your Options",
+      "destination_url": "",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "education-broker-ai-stack",
+      "category": "education",
+      "source": "new proposed concept",
+      "campaign_type": "article",
+      "headline": "Build an AI-Powered Loan Broker Stack.",
+      "description": "Explore tools and workflows that support intake, follow-up, research and operations.",
+      "audience": "Funding brokers and automation builders",
+      "cta": "Explore the AI Stack",
+      "destination_url": "https://tools.distilledfunding.com/ai-loan-broker-stack",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "affiliate-direct-recruitment",
       "category": "affiliate",
-      "name": "Educational recruitment",
+      "source": "five screenshot presets",
+      "campaign_type": "offer",
+      "headline": "Your Network Is an Untapped Revenue Stream",
+      "description": "Connect business owners with capital-access solutions and earn eligible referral commissions through Moonshine Capital.",
+      "audience": "Independent entrepreneurs and referral professionals",
+      "cta": "Become a Funding Partner",
+      "destination_url": "https://join.distilledfunding.com/",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
+    },
+    {
+      "id": "affiliate-educational-recruitment",
+      "category": "affiliate",
+      "source": "five screenshot presets",
+      "campaign_type": "newsletter",
       "headline": "How to Build an AI-Powered Funding Agency",
       "description": "Explore the systems, funding partners, and AI workflows behind an independent funding agency.",
       "audience": "AI entrepreneurs, agency owners and aspiring brokers",
       "cta": "Get the Agency Blueprint",
-      "url": "",
-      "type": "newsletter"
+      "destination_url": "",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
     },
     {
-      "id": "cs-03",
+      "id": "affiliate-veteran-entrepreneurship",
       "category": "affiliate",
-      "name": "Veteran entrepreneurship",
+      "source": "five screenshot presets",
+      "campaign_type": "offer",
       "headline": "Your Next Mission Doesn't Require a Uniform",
       "description": "Apply leadership, discipline and relationship-building skills to entrepreneurship.",
       "audience": "Veterans and transitioning service members",
       "cta": "Explore the Opportunity",
-      "url": "https://join.distilledfunding.com/",
-      "type": "offer"
+      "destination_url": "https://join.distilledfunding.com/",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
     },
     {
-      "id": "cs-04",
+      "id": "affiliate-broker-network-expansion",
       "category": "affiliate",
-      "name": "Broker network expansion",
+      "source": "five screenshot presets",
+      "campaign_type": "offer",
       "headline": "Stop Letting Declined Deals Die",
       "description": "Expand your funding network and explore additional financing options for underserved business clients.",
       "audience": "Commercial finance brokers and ISOs",
       "cta": "Expand Your Funding Network",
-      "url": "https://join.distilledfunding.com/",
-      "type": "offer"
+      "destination_url": "https://join.distilledfunding.com/",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
     },
     {
-      "id": "cs-05",
+      "id": "affiliate-community-growth",
       "category": "affiliate",
-      "name": "Community growth",
+      "source": "five screenshot presets",
+      "campaign_type": "community",
       "headline": "Build With Other Capital Operators",
       "description": "Connect with entrepreneurs exploring funding, partnerships, AI and agency growth.",
       "audience": "Entrepreneurs and referral professionals",
       "cta": "Join the Community",
-      "url": "",
-      "type": "community"
-    },
-    {
-      "id": "cs-06",
-      "category": "affiliate",
-      "name": "Aspiring brokers",
-      "headline": "Stop Applying for Jobs. Start Creating Deals.",
-      "description": "Build an independent business connecting entrepreneurs with capital.",
-      "audience": "Career changers and entrepreneurs",
-      "cta": "Become a Funding Partner",
-      "url": "https://join.distilledfunding.com/",
-      "type": "offer"
-    },
-    {
-      "id": "cs-07",
-      "category": "affiliate",
-      "name": "Professional referrals",
-      "headline": "Your Clients Need Capital. You Need Another Revenue Stream.",
-      "description": "Introduce business funding solutions to clients who need capital.",
-      "audience": "Accountants, consultants and business coaches",
-      "cta": "Explore Partnership Opportunities",
-      "url": "https://join.distilledfunding.com/",
-      "type": "offer"
-    },
-    {
-      "id": "cs-08",
-      "category": "affiliate",
-      "name": "Affiliate marketers",
-      "headline": "Monetize the Business Audience You've Already Built.",
-      "description": "Introduce relevant capital-access solutions to your existing audience.",
-      "audience": "Publishers and affiliate marketers",
-      "cta": "Become an Affiliate Partner",
-      "url": "https://join.distilledfunding.com/",
-      "type": "offer"
-    },
-    {
-      "id": "cs-09",
-      "category": "affiliate",
-      "name": "Real estate professionals",
-      "headline": "Not Every Deal Needs a Mortgage.",
-      "description": "Explore additional funding options for business owners and investors.",
-      "audience": "Realtors and mortgage brokers",
-      "cta": "Explore Funding Partnerships",
-      "url": "https://join.distilledfunding.com/",
-      "type": "offer"
-    },
-    {
-      "id": "cs-10",
-      "category": "affiliate",
-      "name": "Side hustle",
-      "headline": "Congratulations. Your Side Hustle Has a Side Hustle.",
-      "description": "Turn business relationships into potential funding referrals.",
-      "audience": "Freelancers and independent entrepreneurs",
-      "cta": "Make Your Network Work",
-      "url": "https://join.distilledfunding.com/",
-      "type": "offer"
-    },
-    {
-      "id": "cs-11",
-      "category": "funding",
-      "name": "Working capital",
-      "headline": "Growth Doesn't Wait for a Bank Appointment.",
-      "description": "Explore business working-capital options matched to eligibility.",
-      "audience": "Established small-business owners",
-      "cta": "Explore Funding Options",
-      "url": "",
-      "type": "offer"
-    },
-    {
-      "id": "cs-12",
-      "category": "funding",
-      "name": "Funding readiness",
-      "headline": "Know Your Options Before You Apply.",
-      "description": "Understand funding readiness and next steps.",
-      "audience": "Business owners exploring capital",
-      "cta": "Assess Your Options",
-      "url": "",
-      "type": "offer"
-    },
-    {
-      "id": "cs-13",
-      "category": "broker",
-      "name": "Declined deals",
-      "headline": "A Decline Isn't Always the End of the Deal.",
-      "description": "Explore additional funding pathways for clients who do not fit a lender.",
-      "audience": "Commercial finance brokers",
-      "cta": "Explore Broker Partnerships",
-      "url": "https://join.distilledfunding.com/",
-      "type": "offer"
-    },
-    {
-      "id": "cs-14",
-      "category": "newsletter",
-      "name": "Funding Agency Blueprint",
-      "headline": "Your Funding Agency Just Got Smarter.",
-      "description": "Practical systems and AI workflows for modern funding professionals.",
-      "audience": "Solo brokers and agency builders",
-      "cta": "Read the Blueprint",
-      "url": "",
-      "type": "newsletter"
-    },
-    {
-      "id": "cs-15",
-      "category": "video",
-      "name": "Business funding explained",
-      "headline": "The Business Funding Industry, Explained.",
-      "description": "Learn how intermediaries connect businesses with capital-access solutions.",
-      "audience": "Aspiring funding partners",
-      "cta": "Watch the Training",
-      "url": "",
-      "type": "video"
-    },
-    {
-      "id": "cs-16",
-      "category": "lead-magnet",
-      "name": "Agency launch checklist",
-      "headline": "Launch Your Funding Agency With a System.",
-      "description": "A practical checklist for intake, follow-up and partner routing.",
-      "audience": "Aspiring brokers",
-      "cta": "Get the Checklist",
-      "url": "",
-      "type": "article"
-    },
-    {
-      "id": "cs-17",
-      "category": "community",
-      "name": "Capital operators",
-      "headline": "Build With Other Capital Operators.",
-      "description": "Connect with entrepreneurs exploring funding and AI operations.",
-      "audience": "Entrepreneurs and partners",
-      "cta": "Join the Community",
-      "url": "",
-      "type": "community"
-    },
-    {
-      "id": "cs-18",
-      "category": "event",
-      "name": "Networking event",
-      "headline": "Better Business Conversations Start Here.",
-      "description": "Meet operators and discuss funding, referrals and growth.",
-      "audience": "Local entrepreneurs",
-      "cta": "See Event Details",
-      "url": "",
-      "type": "community"
-    },
-    {
-      "id": "cs-19",
-      "category": "product",
-      "name": "Funding assessment",
-      "headline": "Know Your Funding Options Before You Apply.",
-      "description": "Explore a funding-readiness assessment.",
-      "audience": "Business owners",
-      "cta": "Assess Your Options",
-      "url": "",
-      "type": "offer"
-    },
-    {
-      "id": "cs-20",
-      "category": "education",
-      "name": "AI broker stack",
-      "headline": "Build an AI-Powered Loan Broker Stack.",
-      "description": "Explore intake, follow-up and research workflows.",
-      "audience": "Funding brokers and automation builders",
-      "cta": "Explore the AI Stack",
-      "url": "https://tools.distilledfunding.com/ai-loan-broker-stack",
-      "type": "article"
+      "destination_url": "",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "Instagram",
+        "Email"
+      ],
+      "outputs": [
+        "landscape offer",
+        "portrait feed",
+        "vertical story"
+      ],
+      "status": "proposed",
+      "brand": "Moonshine Capital"
     }
   ]
 }
