@@ -1,0 +1,346 @@
+{
+  "schema_version": "1.0.0",
+  "project": "Capital Signal Studio",
+  "repository": "JFeimster/capital-signal-template-engine",
+  "updated_on": "2026-12-11",
+  "source_of_truth": "tasks/capital-signal-tasks.json",
+  "policy": {
+    "existing_systems_first": true,
+    "no_reverification_loops": true,
+    "render_requires_explicit_authorization": true,
+    "publish_requires_separate_authorization": true,
+    "no_new_infrastructure_by_default": true
+  },
+  "status_values": [
+    "todo",
+    "in_progress",
+    "blocked",
+    "done",
+    "cancelled"
+  ],
+  "priority_values": [
+    "P0",
+    "P1",
+    "P2"
+  ],
+  "recommended_execution_batches": [
+    {
+      "id": "BATCH-01",
+      "title": "Integrated campaign production",
+      "task_ids": [
+        "CS-001",
+        "CS-002",
+        "CS-003",
+        "CS-004"
+      ]
+    },
+    {
+      "id": "BATCH-02",
+      "title": "Scale production and reuse",
+      "task_ids": [
+        "CS-005",
+        "CS-006",
+        "CS-007",
+        "CS-008",
+        "CS-009"
+      ]
+    },
+    {
+      "id": "BATCH-03",
+      "title": "Connected distribution and attribution",
+      "task_ids": [
+        "CS-010",
+        "CS-011",
+        "CS-012",
+        "CS-013"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "CS-001",
+      "title": "Campaign-to-assets production workflow",
+      "priority": "P0",
+      "status": "todo",
+      "area": "production",
+      "depends_on": [
+        "CS-002",
+        "CS-003"
+      ],
+      "description": "Connect existing campaign briefs to existing compile/render tools, with explicit per-render authorization. Return downloadable asset pack and reusable request.",
+      "acceptance_criteria": [
+        "A selected preset can generate an approved render request and, after authorization, a ZIP without manual re-entry."
+      ],
+      "related_paths": [
+        "integrations/campaign.mjs",
+        "api/batch",
+        "campaigns/capital-signal-campaign-registry.json"
+      ],
+      "issue_url": null,
+      "owner": null,
+      "notes": ""
+    },
+    {
+      "id": "CS-002",
+      "title": "Native campaign preset library in Studio",
+      "priority": "P0",
+      "status": "todo",
+      "area": "studio",
+      "depends_on": [],
+      "description": "Add browse/search/filter and select for 27 canonical presets inside existing Studio, with editable fields and no parallel registry.",
+      "acceptance_criteria": [
+        "Studio can select any of 27 canonical IDs and populate a campaign workspace."
+      ],
+      "related_paths": [
+        "index.html",
+        "app.js",
+        "campaign.js",
+        "campaigns/capital-signal-campaign-registry.json"
+      ],
+      "issue_url": null,
+      "owner": null,
+      "notes": ""
+    },
+    {
+      "id": "CS-003",
+      "title": "Campaign ZIP packaging contract",
+      "priority": "P0",
+      "status": "todo",
+      "area": "production",
+      "depends_on": [],
+      "description": "Standardize export names and include images, source brief, manifest, approved copy, alt text, channel notes and provenance; reuse existing ZIP functionality.",
+      "acceptance_criteria": [
+        "Single ZIP contains manifest with campaign ID, assets and filenames and no secrets."
+      ],
+      "related_paths": [
+        "api/batch",
+        "integrations/campaign.mjs"
+      ],
+      "issue_url": null,
+      "owner": null,
+      "notes": ""
+    },
+    {
+      "id": "CS-004",
+      "title": "Creative review and approval workspace",
+      "priority": "P0",
+      "status": "todo",
+      "area": "studio",
+      "depends_on": [
+        "CS-002"
+      ],
+      "description": "Reuse existing browser preview and revisions to compare crops and copy; separate draft/approved/render-authorized/publish-authorized states.",
+      "acceptance_criteria": [
+        "User can review variants and approve exact copy/outputs before rendering."
+      ],
+      "related_paths": [
+        "campaign.js",
+        "index.html"
+      ],
+      "issue_url": null,
+      "owner": null,
+      "notes": ""
+    },
+    {
+      "id": "CS-005",
+      "title": "Batch campaign preparation",
+      "priority": "P1",
+      "status": "todo",
+      "area": "production",
+      "depends_on": [
+        "CS-001"
+      ],
+      "description": "Prepare multiple registry campaigns in one run, preserve per-campaign IDs and render authorization; enforce existing API limits.",
+      "acceptance_criteria": [
+        "A batch of selected presets yields separate organized requests/packs, with safe partial-failure handling."
+      ],
+      "related_paths": [
+        "integrations/campaign.mjs"
+      ],
+      "issue_url": null,
+      "owner": null,
+      "notes": ""
+    },
+    {
+      "id": "CS-006",
+      "title": "Reusable brand and design variations",
+      "priority": "P1",
+      "status": "todo",
+      "area": "creative",
+      "depends_on": [
+        "CS-004"
+      ],
+      "description": "Expose existing approved Moonshine Capital brand profiles and template families as selectable campaign variants, without regenerating brand assets.",
+      "acceptance_criteria": [
+        "Campaign can choose a named visual direction and output previews across supported dimensions."
+      ],
+      "related_paths": [
+        "registry.json",
+        "app.js"
+      ],
+      "issue_url": null,
+      "owner": null,
+      "notes": ""
+    },
+    {
+      "id": "CS-007",
+      "title": "Article, newsletter and video repurposing",
+      "priority": "P1",
+      "status": "todo",
+      "area": "content",
+      "depends_on": [
+        "CS-001"
+      ],
+      "description": "Map existing five content profiles to registry campaign inputs; allow URL/text/structured payload and generate channel copy.",
+      "acceptance_criteria": [
+        "One source article/newsletter/video can produce an editable campaign brief and compatible outputs."
+      ],
+      "related_paths": [
+        "content-campaign.js",
+        "examples/content-campaigns.json"
+      ],
+      "issue_url": null,
+      "owner": null,
+      "notes": ""
+    },
+    {
+      "id": "CS-008",
+      "title": "Campaign asset archive and index",
+      "priority": "P1",
+      "status": "todo",
+      "area": "assets",
+      "depends_on": [
+        "CS-003"
+      ],
+      "description": "Define searchable campaign manifest and file layout using existing repositories/storage; avoid introducing a database unless required.",
+      "acceptance_criteria": [
+        "Campaign outputs are traceable by ID, source, category, version and approved destination."
+      ],
+      "related_paths": [
+        "campaigns/"
+      ],
+      "issue_url": null,
+      "owner": null,
+      "notes": ""
+    },
+    {
+      "id": "CS-009",
+      "title": "Affiliate recruitment campaign sequences",
+      "priority": "P1",
+      "status": "todo",
+      "area": "growth",
+      "depends_on": [
+        "CS-002",
+        "CS-007"
+      ],
+      "description": "Turn existing affiliate presets into reusable multi-post sequences with channel copy, CTA and rotation schedule.",
+      "acceptance_criteria": [
+        "At least three recruitment sequences have structured briefs and reusable copy, without publishing."
+      ],
+      "related_paths": [
+        "campaigns/capital-signal-campaign-registry.json"
+      ],
+      "issue_url": null,
+      "owner": null,
+      "notes": ""
+    },
+    {
+      "id": "CS-010",
+      "title": "Wix content and offer intake",
+      "priority": "P2",
+      "status": "todo",
+      "area": "integration",
+      "depends_on": [
+        "CS-007"
+      ],
+      "description": "Use existing Wix content and approved offers as campaign sources via established integrations; preserve applicant/partner routing.",
+      "acceptance_criteria": [
+        "A selected published Wix item can populate a campaign brief without duplicate manual entry."
+      ],
+      "related_paths": [
+        "integrations/"
+      ],
+      "issue_url": null,
+      "owner": null,
+      "notes": ""
+    },
+    {
+      "id": "CS-011",
+      "title": "Partner Command Center marketing resource handoff",
+      "priority": "P2",
+      "status": "todo",
+      "area": "integration",
+      "depends_on": [
+        "CS-008"
+      ],
+      "description": "Provide approved campaign packages and metadata to existing PCC partner resource workflows, using existing auth and storage.",
+      "acceptance_criteria": [
+        "An approved asset pack can be referenced by PCC without duplicating the campaign system."
+      ],
+      "related_paths": [
+        "integrations/"
+      ],
+      "issue_url": null,
+      "owner": null,
+      "notes": ""
+    },
+    {
+      "id": "CS-012",
+      "title": "Distribution-ready content packs",
+      "priority": "P2",
+      "status": "todo",
+      "area": "distribution",
+      "depends_on": [
+        "CS-003",
+        "CS-007"
+      ],
+      "description": "Produce captions, hashtags, alt text, crop guidance and scheduling metadata for requested platforms; no automatic posting.",
+      "acceptance_criteria": [
+        "ZIP contains platform-specific draft copy and assets; distribution remains separately authorized."
+      ],
+      "related_paths": [
+        "campaigns/"
+      ],
+      "issue_url": null,
+      "owner": null,
+      "notes": ""
+    },
+    {
+      "id": "CS-013",
+      "title": "Campaign performance feedback loop",
+      "priority": "P2",
+      "status": "todo",
+      "area": "analytics",
+      "depends_on": [
+        "CS-008",
+        "CS-012"
+      ],
+      "description": "Map approved campaign IDs/UTMs to existing analytics and conversion signals without a new dashboard.",
+      "acceptance_criteria": [
+        "Reports can attribute tracked visits and conversions to campaign IDs when source data is available."
+      ],
+      "related_paths": [
+        "integrations/"
+      ],
+      "issue_url": null,
+      "owner": null,
+      "notes": ""
+    }
+  ],
+  "task_template": {
+    "id": "CS-014",
+    "title": "New task title",
+    "priority": "P1",
+    "status": "todo",
+    "area": "production",
+    "depends_on": [],
+    "description": "Describe the outcome",
+    "acceptance_criteria": [
+      "Observable completion criterion"
+    ],
+    "related_paths": [],
+    "issue_url": null,
+    "owner": null,
+    "notes": ""
+  }
+}
