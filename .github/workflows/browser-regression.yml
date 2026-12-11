@@ -45,6 +45,10 @@ jobs:
         run: |
           code=$(curl --silent --show-error --max-time 15 -o /tmp/mcp-denial.json -w '%{http_code}' -X POST https://capital-signal-template-engine.vercel.app/api/mcp -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' --data '{"jsonrpc":"2.0","id":1,"method":"tools/list"}')
           test "$code" = 401
+      - name: Verify deployed OAuth discovery
+        if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
+        run: |
+          curl --fail --silent --show-error --max-time 15 https://capital-signal-template-engine.vercel.app/.well-known/oauth-protected-resource/api/mcp | python -c 'import json,sys; x=json.load(sys.stdin); assert x["resource"]=="https://capital-signal-template-engine.vercel.app/api/mcp" and x["authorization_servers"]==["https://loaowmappekunngjknnx.supabase.co/auth/v1"]'
       - name: Validate and package portable plugin
         run: python scripts/package-plugin.py
       - uses: actions/upload-artifact@v4

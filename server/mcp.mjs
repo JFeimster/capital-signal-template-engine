@@ -1,6 +1,7 @@
 import {randomUUID,createHash} from 'node:crypto';
 import {contentSchema,channelSchema,prepare} from '../integrations/conversation.mjs';
 import {validate,renderRequest,archive,authorized} from './render.mjs';
+import {createOAuthVerifier,challenge,canCall} from './mcp-oauth.mjs';
 const versions=['2025-11-25','2025-06-18','2025-03-26'];
 const origins=new Set(['https://chatgpt.com','https://chat.openai.com','https://capital-signal-template-engine.vercel.app']);
 const names=['compile_campaign','render_campaign_image','render_campaign_pack'];
@@ -9,6 +10,8 @@ export const tools=names.map((name,i)=>({
  description:['Compile approved content without rendering.','Render an explicitly authorized channel; returns actual image bytes.','Render an explicitly authorized pack; returns actual ZIP bytes as an embedded MCP binary resource. Client download support varies.'][i],
  inputSchema:{type:'object',additionalProperties:false,required:i===0?['content']:i===1?['content','channel','confirmed']:['content','confirmed'],properties:{content:contentSchema,...(i===1?{channel:channelSchema}:{}),...(i?{confirmed:{type:'boolean',description:'True only after explicit authorization to render.'}}:{})}},
  outputSchema:i===0?{type:'object',required:['status','request'],properties:{status:{type:'string',const:'planned'},request:{type:'object'}}}:{type:'object',required:['status','artifact','outputs'],properties:{status:{type:'string',const:'rendered'},artifact:{type:'object',required:['name','mimeType','bytes','sha256'],properties:{name:{type:'string'},mimeType:{type:'string'},bytes:{type:'integer'},sha256:{type:'string'}}},outputs:{type:'array',items:{type:'object'}}}},
+ securitySchemes:[{type:'oauth2',scopes:['openid']}],
+ _meta:{securitySchemes:[{type:'oauth2',scopes:['openid']}]},
  annotations:{readOnlyHint:i===0,destructiveHint:false,idempotentHint:i===0,openWorldHint:false}
 }));
 const toolError=text=>({isError:true,content:[{type:'text',text}]});
@@ -39,13 +42,16 @@ export function createToolRunner({render=renderRequest,pack=archive}={}){
   }catch(e){console.error('Capital Signal MCP render failed:',e.name||'Error');return toolError('Rendering failed; inspect API or Vercel logs before retrying')}finally{busy=false}
  }
 }
-export function createMcpHandler({call=createToolRunner(),key=()=>process.env.CAPITAL_SIGNAL_MCP_API_KEY||process.env.CAPITAL_SIGNAL_API_KEY}={}){
+export function createMcpHandler({call=createToolRunner(),key=()=>process.env.CAPITAL_SIGNAL_MCP_API_KEY||process.env.CAPITAL_SIGNAL_API_KEY,verifyOAuth=createOAuthVerifier()}={}){
  return async(req,res)=>{
   res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');
   const fail=(code,message)=>res.status(code).json({jsonrpc:'2.0',id:null,error:{code:-32000,message}});
   if(req.headers.origin!==undefined&&!origins.has(req.headers.origin))return fail(403,'Origin not allowed');
-  const secret=key();if(!secret)return fail(503,'MCP authentication not configured');
-  if(!authorized(req.headers.authorization,secret)){res.setHeader('WWW-Authenticate','Bearer realm="capital-signal-mcp"');return fail(401,'Unauthorized')}
+  const secret=key(),token=/^Bearer\s+([^\s]+)$/i.exec(req.headers.authorization||'')?.[1];
+  let context=null;
+  if(secret&&authorized(req.headers.authorization,secret))context={kind:'api_key',permissions:['campaign:plan','campaign:render']};
+  else if(token)context=await verifyOAuth(token);
+  if(!context){res.setHeader('WWW-Authenticate',challenge(!!token));if(!secret&&!token)return fail(503,'MCP authentication not configured');return fail(401,'Unauthorized')}
   if(req.method!=='POST'){res.setHeader('Allow','POST');return fail(405,'Stateless JSON response transport; use POST')}
   if(!String(req.headers['content-type']||'').toLowerCase().startsWith('application/json'))return fail(415,'JSON required');
   const accept=String(req.headers.accept||'').toLowerCase();
@@ -63,7 +69,7 @@ export function createMcpHandler({call=createToolRunner(),key=()=>process.env.CA
   if(msg.method==='initialize'){if(typeof msg.params?.protocolVersion!=='string')return rpcError(-32602,'Protocol version required');return reply({protocolVersion:versions.includes(msg.params.protocolVersion)?msg.params.protocolVersion:versions[0],capabilities:{tools:{}},serverInfo:{name:'capital-signal-studio',version:'1.0.0'}})}
   if(msg.method==='ping')return reply({});
   if(msg.method==='tools/list')return reply({tools});
-  if(msg.method==='tools/call'){if(!names.includes(msg.params?.name))return rpcError(-32602,'Unknown tool');return reply(await call(msg.params.name,msg.params.arguments))}
+  if(msg.method==='tools/call'){if(!names.includes(msg.params?.name))return rpcError(-32602,'Unknown tool');if(!canCall(context,msg.params.name))return reply(toolError('Forbidden: campaign rendering permission required'));return reply(await call(msg.params.name,msg.params.arguments))}
   return rpcError(-32601,'Method not found')
  }
 }

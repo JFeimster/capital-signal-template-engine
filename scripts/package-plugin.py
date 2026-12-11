@@ -14,7 +14,7 @@ for key in ('logo','composerIcon'):
 assert c['$schema']=='https://agent-plugins.org/schemas/1.0.0/mcp.schema.json'
 s=c['mcpServers']['capital-signal']
 assert s['type']=='streamable-http' and s['url']=='https://capital-signal-template-engine.vercel.app/api/mcp'
-assert s['extensions']['com.openai']['auth']=={'type':'api_key','headerScheme':'bearer'} and 'headers' not in s
+assert set(s)=={'type','url'}  # OAuth discovery; no packaged credentials or unverified client IDs
 skills=sorted(p.glob('skills/*/SKILL.md'))
 assert len(skills)==8
 for f in skills:

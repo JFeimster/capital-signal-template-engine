@@ -9,5 +9,15 @@
       "maxDuration": 60,
       "includeFiles": "{index.html,registry.js,registry.json,app.js,node_modules/@sparticuz/chromium/bin/**}"
     }
-  }
+  },
+  "rewrites": [
+    {
+      "source": "/.well-known/oauth-protected-resource/api/mcp",
+      "destination": "/api/mcp-metadata"
+    },
+    {
+      "source": "/.well-known/oauth-protected-resource",
+      "destination": "/api/mcp-metadata"
+    }
+  ]
 }

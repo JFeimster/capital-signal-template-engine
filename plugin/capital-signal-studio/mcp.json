@@ -3,15 +3,7 @@
   "mcpServers": {
     "capital-signal": {
       "type": "streamable-http",
-      "url": "https://capital-signal-template-engine.vercel.app/api/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "api_key",
-            "headerScheme": "bearer"
-          }
-        }
-      }
+      "url": "https://capital-signal-template-engine.vercel.app/api/mcp"
     }
   }
 }
