@@ -1,7 +1,7 @@
 import {randomUUID,createHash} from 'node:crypto';
 import {contentSchema,channelSchema,prepare} from '../integrations/conversation.mjs';
 import {validate,renderRequest,archive,authorized} from './render.mjs';
-import {createOAuthVerifier,challenge,canCall} from './mcp-oauth.mjs';
+import {createOAuthVerifier,challenge,canCall,oauthConfig} from './mcp-oauth.mjs';
 const versions=['2025-11-25','2025-06-18','2025-03-26'];
 const origins=new Set(['https://chatgpt.com','https://chat.openai.com','https://capital-signal-template-engine.vercel.app']);
 const names=['compile_campaign','render_campaign_image','render_campaign_pack'];
@@ -51,7 +51,7 @@ export function createMcpHandler({call=createToolRunner(),key=()=>process.env.CA
   let context=null;
   if(secret&&authorized(req.headers.authorization,secret))context={kind:'api_key',permissions:['campaign:plan','campaign:render']};
   else if(token)context=await verifyOAuth(token);
-  if(!context){res.setHeader('WWW-Authenticate',challenge(!!token));if(!secret&&!token)return fail(503,'MCP authentication not configured');return fail(401,'Unauthorized')}
+  if(!context){res.setHeader('WWW-Authenticate',challenge(!!token));if(!secret&&!oauthConfig().enabled)return fail(503,'MCP authentication not configured');return fail(401,'Unauthorized')}
   if(req.method!=='POST'){res.setHeader('Allow','POST');return fail(405,'Stateless JSON response transport; use POST')}
   if(!String(req.headers['content-type']||'').toLowerCase().startsWith('application/json'))return fail(415,'JSON required');
   const accept=String(req.headers.accept||'').toLowerCase();
