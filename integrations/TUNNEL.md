@@ -12,3 +12,7 @@ Run `node integrations/verify-mcp-modern.mjs` with the existing key in the proce
 
 ## Harpoon
 The 2026-12-11 support archive showed four server/discover HTTP 400 failures and eight unsupported harpoon commands. Harpoon has zero configured targets. It is an optional HTTP callout channel, not the creative MCP server. Do not add arbitrary HTTP targets. The v0.0.22 configuration supports `control_plane.poll_channels: [main]` to restrict polling to the MCP channel; use only if needed in an explicitly authorized local launcher change. See https://github.com/openai/tunnel-client/blob/v0.0.22/docs/configuration.md . No local tunnel changes are part of this server patch.
+
+## Accepted hosted workflow (2026-12-11)
+
+The registered tunnel has passed native ChatGPT tool discovery, planning, one image render and one campaign-pack render. The delivered ZIP was decoded and checked; its group JPEG matched the standalone render SHA-256. The standalone tool returned metadata only in that session. Keep the Windows tunnel running while using ChatGPT. The local Codex stdio workflow remains independent. The eight-skill account plugin is still v0.2.0; the attempted v0.3.0 account binding was rejected by Plugin Creator. That account update is separate from the portable package and remains pending. Do not recreate or publish either plugin or alter shared Auth to solve account packaging.

@@ -12,40 +12,40 @@
       "id": "logo",
       "name": "Primary dark logo",
       "path": "assets/logo.webp",
-      "source": "square_logo_on_a_solid_deep_black_background_a_bo.png",
-      "alpha": false,
+      "source": "Brand-Masters/01-Logos/primary-dark-transparent.png",
+      "alpha": true,
       "role": "logo"
     },
     {
       "id": "icon",
       "name": "Jester emblem",
       "path": "assets/icon.webp",
-      "source": "a_bold_vector_style_app_icon_on_a_black_background.png",
-      "alpha": false,
+      "source": "Brand-Masters/01-Logos/jester-dark-transparent.png",
+      "alpha": true,
       "role": "logo"
     },
     {
       "id": "wordmark",
       "name": "Horizontal wordmark",
       "path": "assets/wordmark.webp",
-      "source": "a_clean_graphic_logo_on_a_solid_black_background.png",
-      "alpha": false,
+      "source": "Brand-Masters/01-Logos/wordmark-dark-transparent.png",
+      "alpha": true,
       "role": "logo"
     },
     {
       "id": "lockup",
       "name": "Horizontal logo",
       "path": "assets/lockup.webp",
-      "source": "has_watermark.png",
-      "alpha": false,
+      "source": "Brand-Masters/01-Logos/horizontal-dark-transparent.png",
+      "alpha": true,
       "role": "logo"
     },
     {
       "id": "light",
       "name": "Light logo",
       "path": "assets/light.webp",
-      "source": "a_crisp_vector_style_logo_on_a_white_background_t.png",
-      "alpha": false,
+      "source": "Brand-Masters/01-Logos/primary-light-transparent.png",
+      "alpha": true,
       "role": "logo"
     },
     {

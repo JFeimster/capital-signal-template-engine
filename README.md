@@ -41,7 +41,7 @@ flowchart TD
 | Funding offer | Landscape offer, portrait feed, story | 3 |
 | Community | Square group post, portrait feed, landscape share | 3 |
 
-The five profiles are implemented and regression-tested. Direct integrations with Wix, newsletter systems, ChatGPT/MCP, video workflows, PCC and the Universal Offer Registry are tracked separately; they are not yet connected.
+The five profiles are implemented and regression-tested. Native Codex MCP and the private ChatGPT Secure MCP Tunnel have passed planning and real rendering tests. Remaining Wix, newsletter, video, PCC and Universal Offer Registry integrations are tracked separately. See [tunnel setup](integrations/TUNNEL.md).
 
 ## Quick start
 
@@ -74,7 +74,7 @@ cd capital-signal-template-engine
 python -m http.server 8080
 ```
 
-Open http://localhost:8080. For an offline standalone distribution, run `python build.py` to regenerate the embedded asset registry and `standalone.html`. Browser editing does not require Node or API credentials.
+Open http://localhost:8080. For an offline standalone distribution, run `python build.py` to regenerate the embedded asset registry and `standalone.html`. Run `python build.py --check` to verify exact registry/source consistency; CI enforces this check. Commit the regenerated `registry.js` with its source assets and `registry.json`. Browser editing does not require Node or API credentials.
 
 ## Rendering API
 
@@ -179,3 +179,7 @@ Built for the Moonshine Capital ecosystem.
 
 ## Conversational creative automation (Phase 5D)
 Plugin-first: see [private plugin setup](integrations/PLUGIN.md), [portable package source](plugin/capital-signal-studio/), and [Issue #3](https://github.com/JFeimster/capital-signal-template-engine/issues/3). Existing API, Action and local MCP remain unchanged. Registration and live client acceptance are separate steps.
+
+## Brand source and generated files
+
+The runtime uses approved transparent logo derivatives and the reviewed local artwork snapshot. See `assets/brand-tokens.json` and `assets/brand-runtime-manifest.json` for source provenance, hashes and file sizes. Original brand masters remain in the independent brand library. Keep archives, local credentials, the tunnel launcher, generated standalone HTML, `dist/` and campaign exports out of Git and Vercel.

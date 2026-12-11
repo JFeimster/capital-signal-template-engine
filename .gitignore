@@ -14,3 +14,10 @@ __pycache__/
 *.pyc
 Thumbs.db
 .DS_Store
+
+.vercel
+.env*
+/dist/
+/capital-signal-exports/
+/standalone.html
+/Start-CapitalSignalTunnel.ps1

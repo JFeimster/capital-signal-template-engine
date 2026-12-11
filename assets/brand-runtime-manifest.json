@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "brandMasterVersion": "brand-masters-raster-v1",
+  "assets": [
+    {
+      "path": "assets/logo.webp",
+      "source": "Brand-Masters/01-Logos/primary-dark-transparent.png",
+      "sha256": "c9e82f8ff1af4d831a3d2db9ba3455e416f09ffa476663af62c8ba43b873bcf8",
+      "bytes": 177178,
+      "snapshot_sha256": "b3bad33d3da822c540ac10f7ae2175ee95d71db7146f01f788eefab883f01a7b",
+      "source_sha256": "b87a8214320cd287d37a5bff75eff6539303e63ddd6b35be45fc2e54167d7a11"
+    },
+    {
+      "path": "assets/icon.webp",
+      "source": "Brand-Masters/01-Logos/jester-dark-transparent.png",
+      "sha256": "49e38ed645467f5a70213e574ecd395a23b4120daeca77cc49cecb9a289533bb",
+      "bytes": 80988,
+      "snapshot_sha256": "0e9ac5e019c37b1912875f37e2d6fad5811f63a6458ce913f6de5367426b34e2",
+      "source_sha256": "dde2dbcccc314ab41ca8a6635c15a1b5869999aa6679f2c6302e02a1ea86508f"
+    },
+    {
+      "path": "assets/wordmark.webp",
+      "source": "Brand-Masters/01-Logos/wordmark-dark-transparent.png",
+      "sha256": "5c6c915bdb2c2ec31c003b0785a4648be68fc0ce79339450ff7e72abf3cb0f6c",
+      "bytes": 34552,
+      "snapshot_sha256": "5a45a2e20f09db0d43e61e08f6244615da4eb1e67202cc2c4b37c8a2bc42ed5f",
+      "source_sha256": "49fb2ec2f4b13b7e1883baa8577b1216eefe7581d0b1978944893e4238f88d8c"
+    },
+    {
+      "path": "assets/lockup.webp",
+      "source": "Brand-Masters/01-Logos/horizontal-dark-transparent.png",
+      "sha256": "cb9def6643a5ed6ce2be21c838ab88c92ccaf3b36b0bb2e7c4bf5fb6fce34740",
+      "bytes": 123104,
+      "snapshot_sha256": "1fa7ee5a45e3920f2c9672b31e830a75d6479c5c2a2ec4005f50cab6b3fd300b",
+      "source_sha256": "7be111bb7b60cb256124252431296296a3b9cbcff00ce6e97063dbab7c803d01"
+    },
+    {
+      "path": "assets/light.webp",
+      "source": "Brand-Masters/01-Logos/primary-light-transparent.png",
+      "sha256": "c10669b618bc6c10d0ab0f812d5ac444a6811c4c0d88014bac436d702581b06a",
+      "bytes": 120284,
+      "snapshot_sha256": "b0cf96ffc956f7c303310327026602416b1f8501cb8d8b7bd5a5e83010d4d30c",
+      "source_sha256": "f2b917eddd7a26afd5827ea9f5872e3b63c6f48b7ef93efcafa7d8f6b855e0d3"
+    },
+    {
+      "path": "assets/heritage.webp",
+      "source": "a_highly_detailed_vibrant_neon_style_vector_illus.png",
+      "sha256": "ad4a9f8e924b6501dd3674f40216945ea9b7b6db070fbf18787158217275f542",
+      "bytes": 126192,
+      "snapshot_sha256": "ad4a9f8e924b6501dd3674f40216945ea9b7b6db070fbf18787158217275f542",
+      "source_sha256": "ad4a9f8e924b6501dd3674f40216945ea9b7b6db070fbf18787158217275f542"
+    },
+    {
+      "path": "assets/founder.webp",
+      "source": "confident_bearded_studio_portrait.png",
+      "sha256": "6d326c9bb3dd82d7f30fbfc03fb950d34a1872d4b2acc923ff0e7f9f33ddfe3d",
+      "bytes": 127358,
+      "snapshot_sha256": "6d326c9bb3dd82d7f30fbfc03fb950d34a1872d4b2acc923ff0e7f9f33ddfe3d",
+      "source_sha256": "6d326c9bb3dd82d7f30fbfc03fb950d34a1872d4b2acc923ff0e7f9f33ddfe3d"
+    },
+    {
+      "path": "assets/editorial.webp",
+      "source": "cinematic_portrait_in_a_warm_modern_lounge.png",
+      "sha256": "863c72a8bf2178fc370b1546b3b82d95e22e0dc46605104c48b45008f39d2879",
+      "bytes": 138602,
+      "snapshot_sha256": "863c72a8bf2178fc370b1546b3b82d95e22e0dc46605104c48b45008f39d2879",
+      "source_sha256": "863c72a8bf2178fc370b1546b3b82d95e22e0dc46605104c48b45008f39d2879"
+    },
+    {
+      "path": "assets/cutout.png",
+      "source": "a_high_resolution_cutout_portrait_on_a_transparent.png",
+      "sha256": "99ed8286d8ef15bfeac4a1387be99109f2f79428de703244fe4705bfafdd7dcc",
+      "bytes": 485467,
+      "snapshot_sha256": "99ed8286d8ef15bfeac4a1387be99109f2f79428de703244fe4705bfafdd7dcc",
+      "source_sha256": "99ed8286d8ef15bfeac4a1387be99109f2f79428de703244fe4705bfafdd7dcc"
+    },
+    {
+      "path": "assets/original.webp",
+      "source": "DALL E-Logo for Moonshine Capital.png",
+      "sha256": "ae507b33dd32ebb3700f8e3817675916cbd4c1587867fe82ebce0fcf8cf72fb0",
+      "bytes": 97226,
+      "snapshot_sha256": "ae507b33dd32ebb3700f8e3817675916cbd4c1587867fe82ebce0fcf8cf72fb0",
+      "source_sha256": "ae507b33dd32ebb3700f8e3817675916cbd4c1587867fe82ebce0fcf8cf72fb0"
+    },
+    {
+      "path": "assets/cover-reference.webp",
+      "source": "wide_cinematic_banner_dark_grayscale_mountain_la.png",
+      "sha256": "605ccdabd1cb4fbaa240744508cff8064d4201ab0851f9db36edab79b1ec3707",
+      "bytes": 54654,
+      "snapshot_sha256": "605ccdabd1cb4fbaa240744508cff8064d4201ab0851f9db36edab79b1ec3707",
+      "source_sha256": "605ccdabd1cb4fbaa240744508cff8064d4201ab0851f9db36edab79b1ec3707"
+    },
+    {
+      "path": "assets/content-reference.webp",
+      "source": "promotional_social_media_graphic_dark_moody_back.png",
+      "sha256": "d5695b718ecc32f944884a5bfc424758677ef7ed7b0475dbfaf58ed08e4891b1",
+      "bytes": 115692,
+      "snapshot_sha256": "d5695b718ecc32f944884a5bfc424758677ef7ed7b0475dbfaf58ed08e4891b1",
+      "source_sha256": "d5695b718ecc32f944884a5bfc424758677ef7ed7b0475dbfaf58ed08e4891b1"
+    },
+    {
+      "path": "assets/funding-reference.webp",
+      "source": "infographic_poster_dark_black_charcoal_backgroun.png",
+      "sha256": "86e266c4bc12b780352e00069e4ad2d657d60ff0881a82d865b02f936490b25c",
+      "bytes": 164876,
+      "snapshot_sha256": "86e266c4bc12b780352e00069e4ad2d657d60ff0881a82d865b02f936490b25c",
+      "source_sha256": "86e266c4bc12b780352e00069e4ad2d657d60ff0881a82d865b02f936490b25c"
+    }
+  ]
+}

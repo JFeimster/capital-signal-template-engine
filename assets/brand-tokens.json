@@ -1,0 +1,23 @@
+{
+  "name": "Moonshine Capital \u2014 Capital Signal",
+  "version": "brand-masters-raster-v1",
+  "primary_identity": "approved-green-and-white-jester",
+  "palette": {
+    "nearBlack": "#050505",
+    "carbon": "#111111",
+    "signalGreen": "#00FF66",
+    "white": "#FFFFFF",
+    "mutedGray": "#A0A0A0"
+  },
+  "usage": {
+    "logos_are_vector": false,
+    "logos_derived_from": "Capital Signal.zip/Capital Signal/Logos",
+    "do_not_invent_brand_mark": true,
+    "small_text_on_white": "Use dark green (#007A36) rather than Signal Green for contrast.",
+    "heritage_art": "Retain 06-logo-heritage-full-color.png unchanged."
+  },
+  "font_guidance": {
+    "headline": "Heavy geometric sans-serif; approved wordmark remains raster artwork",
+    "body": "Readable modern sans-serif; exact brand font not identified"
+  }
+}

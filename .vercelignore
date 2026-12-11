@@ -15,3 +15,7 @@ __pycache__/
 Thumbs.db
 .DS_Store
 /.git/
+/dist/
+/capital-signal-exports/
+/standalone.html
+/Start-CapitalSignalTunnel.ps1

@@ -2,7 +2,7 @@ import json, zipfile, io, os
 from playwright.sync_api import sync_playwright
 from PIL import Image
 with sync_playwright() as p:
-    browser=p.chromium.launch(args=['--no-sandbox'])
+    browser=p.chromium.launch(args=['--no-sandbox'], executable_path=os.environ.get('CHROME_PATH') or None)
     page=browser.new_page(accept_downloads=True)
     errors=[]
     page.on('pageerror',lambda e:errors.append(str(e)))
