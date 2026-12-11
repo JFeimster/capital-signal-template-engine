@@ -1,3 +1,5 @@
+<img width="1774" height="887" alt="social-preview-2x1" src="https://github.com/user-attachments/assets/a86cf401-f1f2-4e6d-a501-302c9712aa0f" />
+
 # Capital Signal Studio
 
 **Create. Customize. Dominate.**
