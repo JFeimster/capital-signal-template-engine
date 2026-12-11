@@ -30,7 +30,7 @@ export function validate(j,single=false){
  return {schemaVersion:1,campaignId:string(j.campaignId,100)?j.campaignId:null,campaignName:j.campaignName,configuration:out,outputs};
 }
 let htmlPromise;
-async function documentHTML(){if(!htmlPromise)htmlPromise=Promise.all(['index.html','registry.js','app.js'].map(f=>readFile(resolve(root,f),'utf8'))).then(([h,r,a])=>h.replace('<script src="registry.js"></script>',()=>'<script>'+r+'</script>').replace('<script src="app.js"></script>',()=>'<script>'+a+'</script>').replace('<script src="campaign.js"></script>','').replace('<link rel="stylesheet" href="style.css">',''));return htmlPromise}
+async function documentHTML(){if(!htmlPromise)htmlPromise=Promise.all(['index.html','registry.js','app.js'].map(f=>readFile(resolve(root,f),'utf8'))).then(([h,r,a])=>h.replace('<script src="registry.js"></script>',()=>'<script>'+r+'</script>').replace('<script src="app.js"></script>',()=>'<script>'+a+'</script>').replace('<script src="content-campaign.js"></script>','').replace('<script src="campaign.js"></script>','').replace('<link rel="stylesheet" href="style.css">',''));return htmlPromise}
 export async function renderRequest(request){let browser;try{
  const local=process.env.CHROME_PATH;
  const executablePath=local||await chromium.executablePath();

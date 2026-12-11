@@ -1,0 +1,37 @@
+[
+  {
+    "type": "article",
+    "title": "AI tools for business funding",
+    "description": "A practical guide for independent funding professionals.",
+    "url": "https://www.distilledfunding.com/",
+    "campaignName": "Example article campaign"
+  },
+  {
+    "type": "newsletter",
+    "title": "Build a smarter funding agency",
+    "description": "Operating systems for independent brokers.",
+    "url": "https://www.distilledfunding.com/",
+    "campaignName": "Example newsletter campaign"
+  },
+  {
+    "type": "video",
+    "title": "Business funding: what actually helps?",
+    "description": "An educational walkthrough.",
+    "url": "https://www.distilledfunding.com/",
+    "campaignName": "Example video campaign"
+  },
+  {
+    "type": "offer",
+    "title": "Explore business funding options",
+    "description": "Compare available financing paths. Eligibility and terms vary.",
+    "url": "https://www.distilledfunding.com/",
+    "campaignName": "Example offer campaign"
+  },
+  {
+    "type": "community",
+    "title": "What is your biggest funding agency bottleneck?",
+    "description": "Share your experience and discuss practical solutions.",
+    "url": "https://www.distilledfunding.com/",
+    "campaignName": "Example community campaign"
+  }
+]

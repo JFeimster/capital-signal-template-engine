@@ -32,3 +32,6 @@ To repeat the smoke test: `python build.py`, install Python packages `playwright
 
 ## Phase 4 — Rendering API
 Set a strong random CAPITAL_SIGNAL_API_KEY in Vercel production environment variables and redeploy. Without it rendering fails closed (503). POST /api/render for one output or /api/batch for up to five. Use Authorization: Bearer <key> and Content-Type: application/json. See examples/render-request.json and api-contract/openapi.json. Example: curl -H "Authorization: Bearer $CAPITAL_SIGNAL_API_KEY" -H "Content-Type: application/json" --data @examples/render-request.json https://capital-signal-template-engine.vercel.app/api/render -o graphic.jpg. Limits: 2 MB request, 10 million total output pixels, 4 MB response, one active request per warm function instance (not a global rate limiter). No remote asset URLs are fetched. The browser UI remains local-first. Headless rendering uses the same Canvas code; system fonts can differ. npm install && npm test runs API rendering tests; CHROME_PATH optionally points to installed Chromium.
+
+## Phase 5 — Content-to-Campaign
+See [integration guide](integrations/README.md) for shared content profiles, browser campaign builder, Node adapter, request-only mode and authenticated production smoke test. Existing rendering endpoints remain unchanged.

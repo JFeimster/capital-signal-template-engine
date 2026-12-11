@@ -36,6 +36,13 @@ with sync_playwright() as p:
             m=json.loads(z.read('manifest.json'));assert len(m['outputs'])==count
             for o in m['outputs']:
                 im=Image.open(io.BytesIO(z.read(o['filename'])));assert im.size==(o['width'],o['height'])
+    page.locator('#contentJSON').fill(json.dumps({'type':'community','title':'Community campaign test','url':'https://www.distilledfunding.com/'}))
+    page.locator('#contentCampaignBuild').click()
+    assert page.locator('#packSelect').input_value()=='community'
+    assert page.locator('#headline').input_value()=='Community campaign test'
+    with page.expect_download() as d: page.locator('#requestExport').click()
+    request=json.loads(d.value.path().read_text())
+    assert len(request['outputs'])==3 and request['configuration']['format']=='jpeg'
     page.locator('[data-id=carousel]').click()
     with page.expect_download(timeout=120000) as d: page.locator('#exportCarousel').click()
     with zipfile.ZipFile(d.value.path()) as z: assert z.testzip() is None and len(z.namelist())>=4
