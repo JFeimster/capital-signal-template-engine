@@ -2,6 +2,12 @@
 
 > **Canonical machine-readable backlog:** [tasks/capital-signal-tasks.json](tasks/capital-signal-tasks.json). Keep IDs and status synchronized. This is a production roadmap, not a request for recurring audits.
 
+## Product expansion specification
+
+- [Complete nine-section product specification](docs/CAPITAL_SIGNAL_EXPANSION_SPEC.md)
+- [Structured expansion specification](docs/campaigns/expansion-spec.json)
+- [Selective archive import plan](docs/campaigns/ARCHIVE_IMPORT_PLAN.md)
+
 ## Operating rules
 
 - Reuse the working browser studio, Canvas renderer, authenticated API, MCP tunnel and **27 campaign presets**.
