@@ -1,0 +1,6 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {prepareCampaign,prepareResourceHandoff,sources} from '../integrations/ecosystem.mjs';
+test('all source types map to existing profiles without rendering',()=>{for(const source of Object.keys(sources)){const b=prepareCampaign({source,sourceId:'demo',title:'Example',destinationUrl:'https://example.com/content',approvedForMarketing:true});assert.equal(b.renderRequest.campaignId,source+':demo');assert.ok(b.renderRequest.outputs.length);assert.equal(b.approval.renderAuthorized,false);}});
+test('rejects unapproved content and credential-bearing destination',()=>{assert.throws(()=>prepareCampaign({source:'wix-article'}));assert.throws(()=>prepareCampaign({source:'wix-article',sourceId:'1',title:'X',destinationUrl:'https://u:p@example.com',approvedForMarketing:true}));});
+test('resource handoff is explicit and public only',()=>{const x={campaignId:'1',title:'Kit',packageUrl:'https://example.com/kit.zip',audience:['Affiliate partners'],approvedForPartnerUse:true,visibility:'public'};assert.equal(prepareResourceHandoff(x).id,'capital-signal:1');assert.throws(()=>prepareResourceHandoff({...x,visibility:'private'}));assert.throws(()=>prepareResourceHandoff({...x,approvedForPartnerUse:false}));});
