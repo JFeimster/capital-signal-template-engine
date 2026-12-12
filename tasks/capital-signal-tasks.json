@@ -110,7 +110,10 @@
       ],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        9
+      ]
     },
     {
       "id": "CS-002",
@@ -131,7 +134,11 @@
       ],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        5,
+        9
+      ]
     },
     {
       "id": "CS-003",
@@ -150,7 +157,11 @@
       ],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        6,
+        9
+      ]
     },
     {
       "id": "CS-004",
@@ -171,7 +182,12 @@
       ],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        1,
+        5,
+        9
+      ]
     },
     {
       "id": "CS-005",
@@ -191,7 +207,10 @@
       ],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        9
+      ]
     },
     {
       "id": "CS-006",
@@ -212,7 +231,10 @@
       ],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        9
+      ]
     },
     {
       "id": "CS-007",
@@ -233,7 +255,11 @@
       ],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        5,
+        9
+      ]
     },
     {
       "id": "CS-008",
@@ -253,7 +279,10 @@
       ],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        9
+      ]
     },
     {
       "id": "CS-009",
@@ -274,7 +303,10 @@
       ],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        9
+      ]
     },
     {
       "id": "CS-010",
@@ -294,7 +326,11 @@
       ],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        8,
+        9
+      ]
     },
     {
       "id": "CS-011",
@@ -314,7 +350,11 @@
       ],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        8,
+        9
+      ]
     },
     {
       "id": "CS-012",
@@ -335,7 +375,11 @@
       ],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        6,
+        9
+      ]
     },
     {
       "id": "CS-013",
@@ -356,7 +400,11 @@
       ],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        8,
+        9
+      ]
     },
     {
       "id": "CS-014",
@@ -372,7 +420,11 @@
       "related_paths": [],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        1,
+        9
+      ]
     },
     {
       "id": "CS-015",
@@ -388,7 +440,11 @@
       "related_paths": [],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        4,
+        9
+      ]
     },
     {
       "id": "CS-016",
@@ -406,7 +462,11 @@
       "related_paths": [],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        4,
+        9
+      ]
     },
     {
       "id": "CS-017",
@@ -426,7 +486,12 @@
       "related_paths": [],
       "issue_url": null,
       "owner": null,
-      "notes": "Coordinate with CS-004; CS-017 owns fit diagnostics and format previews."
+      "notes": "Coordinate with CS-004; CS-017 owns fit diagnostics and format previews.",
+      "spec_sections": [
+        1,
+        4,
+        9
+      ]
     },
     {
       "id": "CS-018",
@@ -445,7 +510,11 @@
       "related_paths": [],
       "issue_url": null,
       "owner": null,
-      "notes": "Share preset integration with CS-002; CS-018 owns prompt/patch workflow."
+      "notes": "Share preset integration with CS-002; CS-018 owns prompt/patch workflow.",
+      "spec_sections": [
+        5,
+        9
+      ]
     },
     {
       "id": "CS-019",
@@ -461,7 +530,11 @@
       "related_paths": [],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        7,
+        9
+      ]
     },
     {
       "id": "CS-020",
@@ -480,7 +553,13 @@
       "related_paths": [],
       "issue_url": null,
       "owner": null,
-      "notes": "Coordinate with CS-006; CS-020 owns family/format registry, CS-006 owns creative directions."
+      "notes": "Coordinate with CS-006; CS-020 owns family/format registry, CS-006 owns creative directions.",
+      "spec_sections": [
+        2,
+        3,
+        7,
+        9
+      ]
     },
     {
       "id": "CS-021",
@@ -499,7 +578,11 @@
       "related_paths": [],
       "issue_url": null,
       "owner": null,
-      "notes": "Extend CS-009 recruitment sequences with personalization, not a duplicate sequence library."
+      "notes": "Extend CS-009 recruitment sequences with personalization, not a duplicate sequence library.",
+      "spec_sections": [
+        2,
+        9
+      ]
     },
     {
       "id": "CS-022",
@@ -518,7 +601,11 @@
       "related_paths": [],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        2,
+        9
+      ]
     },
     {
       "id": "CS-023",
@@ -537,7 +624,12 @@
       "related_paths": [],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        2,
+        8,
+        9
+      ]
     },
     {
       "id": "CS-024",
@@ -556,7 +648,13 @@
       "related_paths": [],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        2,
+        3,
+        6,
+        9
+      ]
     },
     {
       "id": "CS-025",
@@ -576,7 +674,12 @@
       "related_paths": [],
       "issue_url": null,
       "owner": null,
-      "notes": "Extend CS-003 packaging contract and CS-012 channel copy; reuse both."
+      "notes": "Extend CS-003 packaging contract and CS-012 channel copy; reuse both.",
+      "spec_sections": [
+        3,
+        6,
+        9
+      ]
     },
     {
       "id": "CS-026",
@@ -595,7 +698,12 @@
       "related_paths": [],
       "issue_url": null,
       "owner": null,
-      "notes": ""
+      "notes": "",
+      "spec_sections": [
+        2,
+        7,
+        9
+      ]
     },
     {
       "id": "CS-027",
@@ -616,7 +724,11 @@
       "related_paths": [],
       "issue_url": null,
       "owner": null,
-      "notes": "Extend CS-010 and CS-011 adapters rather than creating competing integrations."
+      "notes": "Extend CS-010 and CS-011 adapters rather than creating competing integrations.",
+      "spec_sections": [
+        8,
+        9
+      ]
     }
   ],
   "task_template": {
@@ -641,5 +753,10 @@
       "BATCH-01"
     ],
     "note": "Coordinate both batches: implement shared layout and Studio foundation before adding families; CS-002 precedes CS-018. Then prioritize BATCH-05 with BATCH-02, and BATCH-06 with BATCH-03. Follow task dependencies rather than batch numbers. Do not duplicate implementation."
+  },
+  "specification": {
+    "markdown": "docs/CAPITAL_SIGNAL_EXPANSION_SPEC.md",
+    "structured": "docs/campaigns/expansion-spec.json",
+    "archive_import": "docs/campaigns/ARCHIVE_IMPORT_PLAN.md"
   }
 }
