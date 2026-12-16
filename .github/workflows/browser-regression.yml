@@ -14,7 +14,9 @@ jobs:
           python-version: '3.12'
       - name: Verify embedded asset registry
         run: python build.py --check
-      - run: pip install playwright pillow
+      - run: pip install playwright pillow jsonschema
+      - name: Verify Site Brand Assets contracts and hosted packaging
+        run: python tests/site_brand_assets.py
       - run: python -m playwright install --with-deps chromium
       - run: |
           python -m http.server 8000 > /tmp/studio.log 2>&1 &

@@ -2,7 +2,7 @@
   "interface": {
     "displayName": "Capital Signal Studio",
     "shortDescription": "Branded campaign graphics",
-    "longDescription": "Compile approved content into campaign plans and render PNG, JPEG or ZIP files using the existing Capital Signal Studio engine. Review before rendering. Never publishes content.",
+    "longDescription": "Review website artwork, plan or create branded graphics, prepare reusable asset handoffs, and compile approved campaigns using Capital Signal Studio. Never publishes content without authorization.",
     "developerName": "Jason Feimster",
     "category": "Productivity",
     "capabilities": [
@@ -10,7 +10,7 @@
     ],
     "defaultPrompt": [
       "Plan a campaign from my approved article.",
-      "Review a website using Site Brand Assets.",
+      "Review a website and prepare branded artwork using Site Brand Assets.",
       "Render a single approved campaign graphic."
     ],
     "logo": "./assets/icon.svg",
@@ -20,8 +20,8 @@
   },
   "apps": "./.app.json",
   "name": "capital-signal-studio",
-  "version": "0.3.6",
-  "description": "Plan and render reviewed Moonshine Capital marketing campaigns.",
+  "version": "0.3.7",
+  "description": "Plan website brand assets and reviewed marketing campaigns; prepare creative production handoffs.",
   "author": {
     "name": "Jason Feimster"
   },
@@ -33,7 +33,11 @@
     "mcp",
     "website",
     "brand assets",
-    "visual identity"
+    "visual identity",
+    "artwork",
+    "image transformation",
+    "asset registry",
+    "creative briefs"
   ],
   "homepage": "https://capital-signal-template-engine.vercel.app/",
   "repository": "https://github.com/JFeimster/capital-signal-template-engine",

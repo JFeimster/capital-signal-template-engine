@@ -51,6 +51,13 @@ for f in skills:
     assert 0 < len(t.encode()) < 1048576
 files = sorted(f for f in p.rglob('*') if f.is_file())
 expected_files = {p/'README.md', p/'plugin.json', p/'.app.json', p/'.codex-plugin/plugin.json', p/'assets/icon.svg', *skills}
+# Only approved support contracts may accompany the Site Brand Assets skill.
+references = p/'skills/site-brand-assets/references'
+contracts = {references/'brand-profile.schema.json', references/'asset-registry.schema.json'}
+for contract in contracts:
+    schema = json.loads(contract.read_text(encoding='utf-8'))
+    assert schema['$schema'] == 'https://json-schema.org/draft/2020-12/schema'
+expected_files |= contracts
 assert set(files) == expected_files, 'Unexpected or missing hosted files (direct MCP files must remain outside the package)'
 assert all(not f.is_symlink() and f.resolve().is_relative_to(p.resolve()) for f in p.rglob('*')), 'Unsafe package path'
 out = Path(sys.argv[1]) if len(sys.argv)>1 else root/'dist'/'capital-signal-studio-plugin.zip'

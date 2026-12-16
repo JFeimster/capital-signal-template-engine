@@ -22,3 +22,7 @@ bearer_token_env_var = "CAPITAL_SIGNAL_API_KEY"
 ```
 
 References: https://developers.openai.com/plugins/build/plugins ; https://developers.openai.com/plugins/build/auth ; https://modelcontextprotocol.io/specification/2025-11-25/basic/transports ; https://modelcontextprotocol.io/specification/2025-11-25/server/tools
+
+## v0.3.7 — Visual Asset Production (repository candidate)
+
+Site Brand Assets now supports exact-source visual inventories, authorized native image generation and transformations, placement briefs, portable brand and asset JSON contracts, and Codex handoffs. The contracts live alongside the skill and are included in the hosted ZIP. They are planning/interchange formats, not native Studio imports or remote brand storage. Run `python tests/site_brand_assets.py` after installing jsonschema for offline validation. No production render is required by these tests. The live private ChatGPT release stays at v0.3.6 until separately updated and tested.

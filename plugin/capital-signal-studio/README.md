@@ -15,3 +15,7 @@ Browser availability must be verified after upload. No rendering or publication 
 ## Hosted v0.3.6 baseline
 
 This package is the browser-compatible hosted source: nine skills, existing Tunnel app binding, no direct MCP declaration. Keep direct client configuration in `integrations/codex/mcp.json` outside this package. Browser access and Site Brand Assets planning were demonstrated on December 16, 2026; rendering was not retested during that skill test. Build with `python scripts/package-plugin.py` from the repository root. Repository packaging does not automatically update the private ChatGPT release.
+
+## v0.3.7 — Visual Asset Production
+
+Adds placement briefs, visual inventories, authorized native image generation/editing, portable JSON contracts and Codex handoffs. Native image tools depend on the host; the Tunnel still renders only the default brand. No persistent vault or native Studio import is introduced. This is repository source, not an automatic hosted release update.

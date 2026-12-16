@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Portable site brand profile",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "brandId": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]*$"
+    },
+    "brandName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "siteUrl": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "designDirection": {
+      "type": "string",
+      "minLength": 1
+    },
+    "palette": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      }
+    },
+    "typography": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "logoSources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "kind": {
+            "enum": [
+              "live",
+              "repository",
+              "user-supplied",
+              "generated",
+              "inferred"
+            ]
+          },
+          "reference": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "rights": {
+            "enum": [
+              "owned",
+              "licensed",
+              "permission-required",
+              "unknown"
+            ]
+          }
+        },
+        "required": [
+          "kind",
+          "reference",
+          "rights"
+        ]
+      }
+    },
+    "visualGuidelines": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "kind": {
+            "enum": [
+              "live",
+              "repository",
+              "user-supplied",
+              "generated",
+              "inferred"
+            ]
+          },
+          "reference": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "rights": {
+            "enum": [
+              "owned",
+              "licensed",
+              "permission-required",
+              "unknown"
+            ]
+          }
+        },
+        "required": [
+          "kind",
+          "reference",
+          "rights"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "brandId",
+    "brandName",
+    "siteUrl",
+    "designDirection",
+    "palette",
+    "typography",
+    "logoSources",
+    "visualGuidelines",
+    "evidence"
+  ]
+}

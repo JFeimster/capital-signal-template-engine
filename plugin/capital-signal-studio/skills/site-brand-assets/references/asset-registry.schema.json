@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Portable site asset registry",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "brandId": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]*$"
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "assetId": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]*$"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "status": {
+            "enum": [
+              "existing",
+              "proposed",
+              "generated"
+            ]
+          },
+          "action": {
+            "enum": [
+              "keep",
+              "reuse",
+              "transform",
+              "replace",
+              "generate"
+            ]
+          },
+          "page": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "placement": {
+            "type": "string",
+            "minLength": 1
+          },
+          "purpose": {
+            "type": "string"
+          },
+          "source": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "enum": [
+                  "live",
+                  "repository",
+                  "user-supplied",
+                  "generated",
+                  "inferred"
+                ]
+              },
+              "reference": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rights": {
+                "enum": [
+                  "owned",
+                  "licensed",
+                  "permission-required",
+                  "unknown"
+                ]
+              }
+            },
+            "required": [
+              "kind",
+              "reference",
+              "rights"
+            ]
+          },
+          "derivedFrom": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]*$"
+            }
+          },
+          "targetWidth": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1
+          },
+          "targetHeight": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1
+          },
+          "actualWidth": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1
+          },
+          "actualHeight": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1
+          },
+          "filename": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "sha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[a-fA-F0-9]{64}$"
+          },
+          "format": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "altText": {
+            "type": "string"
+          },
+          "brief": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "assetId",
+          "version",
+          "status",
+          "action",
+          "page",
+          "placement",
+          "purpose",
+          "source",
+          "derivedFrom",
+          "targetWidth",
+          "targetHeight",
+          "actualWidth",
+          "actualHeight",
+          "filename",
+          "sha256",
+          "format",
+          "altText",
+          "brief"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "brandId",
+    "assets"
+  ]
+}
