@@ -178,7 +178,7 @@ Capital Signal Studio is a deterministic creative production tool, not an AI ima
 Built for the Moonshine Capital ecosystem.
 
 ## Conversational creative automation (Phase 5D)
-Plugin-first: see [private plugin setup](integrations/PLUGIN.md), [portable package source](plugin/capital-signal-studio/), and [Issue #3](https://github.com/JFeimster/capital-signal-template-engine/issues/3). Existing API, Action and local MCP remain unchanged. Registration and live client acceptance are separate steps.
+Plugin-first: see [private plugin setup](integrations/PLUGIN.md), [portable package source](plugin/capital-signal-studio/), and [Issue #3](https://github.com/JFeimster/capital-signal-template-engine/issues/3). Existing API, Action and local MCP remain unchanged. The hosted plugin source is synchronized to v0.3.6: nine skills, existing Tunnel binding, no direct MCP declarations. Browser activation and Site Brand Assets planning were demonstrated. Direct client configuration remains separate in [integrations/codex/mcp.json](integrations/codex/mcp.json). Build the hosted ZIP with `python scripts/package-plugin.py`; repository CI does not update the private ChatGPT release.
 
 ## Brand source and generated files
 

@@ -1,13 +1,17 @@
-# Capital Signal Studio — private plugin package
+# Capital Signal Studio — private plugin
 
-Portable Agent Plugins 1.0 package. Eight skills and the existing production /api/mcp endpoint. No account changes, installation, or publishing.
+Version 0.3.6 is a browser-compatibility candidate. It binds the existing Capital Signal Studio — Tunnel app to the nine-skill private plugin. No direct MCP declarations are included. Keep the authorized Windows tunnel client running to use hosted ChatGPT tools. The tunnel supplies upstream authentication; no credentials are packaged. Do not enable shared OAuth or create duplicate connections.
 
-Version 0.2.0 uses standard MCP OAuth discovery. The shared provider activation and registered ChatGPT connection mapping are pending; see integrations/OAUTH.md in the repository. Existing API key integrations remain unchanged. No credentials are included.
+Use compile_campaign to plan reviewed content. Obtain explicit authorization before calling render_campaign_image or render_campaign_pack with confirmed=true. Never publish or retry failed renders without authorization.
 
-MCP image content and embedded ZIP binary resources contain the actual bytes and SHA-256. The URN is not a public URL. ChatGPT native attachment/download behavior remains to be tested after private registration. Use the existing browser studio, local MCP or Node verifier when the client cannot extract the binary.
+Hosted planning and rendering passed on December 11, 2026. The ZIP binary was delivered and independently verified. A standalone image call returned metadata in the tested host; the identical image was available from the verified ZIP. Never invent a download URL from an artifact URN.
 
-Full setup: https://github.com/JFeimster/capital-signal-template-engine/blob/main/integrations/PLUGIN.md
+Existing local Codex stdio configuration and API-key rendering workflows remain separate and unchanged. See the repository for setup and fallback instructions:
+- https://github.com/JFeimster/capital-signal-template-engine/blob/main/integrations/TUNNEL.md
+- https://github.com/JFeimster/capital-signal-template-engine/blob/main/integrations/CODEX-WORKFLOW.md
 
-## Current connection status
+Browser availability must be verified after upload. No rendering or publication is authorized by installation.
 
-This is the portable v0.2.0 source package, not the account-specific tunnel binding. The verified ChatGPT connection uses the existing Secure MCP Tunnel. Direct hosted OAuth remains deferred. Local Codex and API-key integrations remain supported. Do not install this package as a duplicate of the existing account plugin.
+## Hosted v0.3.6 baseline
+
+This package is the browser-compatible hosted source: nine skills, existing Tunnel app binding, no direct MCP declaration. Keep direct client configuration in `integrations/codex/mcp.json` outside this package. Browser access and Site Brand Assets planning were demonstrated on December 16, 2026; rendering was not retested during that skill test. Build with `python scripts/package-plugin.py` from the repository root. Repository packaging does not automatically update the private ChatGPT release.
