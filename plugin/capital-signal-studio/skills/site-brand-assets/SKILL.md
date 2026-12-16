@@ -13,6 +13,8 @@ Inspect accessible pages and, when available and relevant, source HTML/CSS, asse
 
 For each existing asset provide a stable ID, actual source URL or supplied file, page/placement, purpose, observed dimensions if known, and recommended keep/reuse/transform/replace action. Show the actual asset inline or as a thumbnail when the host supports that exact source; otherwise provide a labeled source link. Never substitute generic image-search results for existing artwork, or use unrelated reference images as decoration. Label any optional visual inspiration separately and only include it when requested or materially helpful. Distinguish actual artwork from conceptual layouts.
 
+For Capital Signal creative direction, read [the design guide](references/capital-signal-design-guide.md). Adapt its visual treatment to the target brand; do not add Moonshine Capital marks to another brand without direction.
+
 ## 2. Briefs and production queue
 
 Offer whole-site discovery or targeted placements (hero, cards, banners, process illustrations, social previews, directory graphics). For each requested concept include asset ID, page/component, purpose, target dimensions or aspect ratio (label estimates), subject, composition, crop/safe zone, palette, exact approved copy or no embedded text, accessibility alt text, source/reference, desired formats, and creative variation. Preserve existing visual identity and meaningful subjects. Diversify characters, environment, composition and poses where applicable. Keep text in HTML when suitable. Identify priority and reuse/transform/generate action. Do not automatically expand a small request into a full campaign.
