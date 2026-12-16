@@ -55,6 +55,7 @@ class SiteBrandAssetsTests(unittest.TestCase):
                 names = set(z.namelist())
                 self.assertEqual(sum(n.endswith('/SKILL.md') for n in names), 9)
                 self.assertIn('skills/site-brand-assets/references/asset-registry.schema.json', names)
+                self.assertIn('skills/site-brand-assets/references/capital-signal-design-guide.md', names)
                 self.assertNotIn('mcp.json', names)
                 self.assertNotIn('.mcp.json', names)
             manifest = p/'.codex-plugin/plugin.json'

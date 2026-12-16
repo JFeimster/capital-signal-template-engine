@@ -57,7 +57,7 @@ contracts = {references/'brand-profile.schema.json', references/'asset-registry.
 for contract in contracts:
     schema = json.loads(contract.read_text(encoding='utf-8'))
     assert schema['$schema'] == 'https://json-schema.org/draft/2020-12/schema'
-expected_files |= contracts
+expected_files |= contracts | {references/'capital-signal-design-guide.md'}
 assert set(files) == expected_files, 'Unexpected or missing hosted files (direct MCP files must remain outside the package)'
 assert all(not f.is_symlink() and f.resolve().is_relative_to(p.resolve()) for f in p.rglob('*')), 'Unsafe package path'
 out = Path(sys.argv[1]) if len(sys.argv)>1 else root/'dist'/'capital-signal-studio-plugin.zip'

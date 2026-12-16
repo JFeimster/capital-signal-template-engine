@@ -1,5 +1,13 @@
 name: Browser regression
-on: [push, workflow_dispatch]
+on:
+  push:
+    paths-ignore:
+      - 'README.md'
+      - 'docs/**'
+  workflow_dispatch:
+concurrency:
+  group: browser-regression-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
@@ -17,7 +25,8 @@ jobs:
       - run: pip install playwright pillow jsonschema
       - name: Verify Site Brand Assets contracts and hosted packaging
         run: python tests/site_brand_assets.py
-      - run: python -m playwright install --with-deps chromium
+      - id: chromium_install
+        run: python -m playwright install --with-deps chromium
       - run: |
           python -m http.server 8000 > /tmp/studio.log 2>&1 &
           python tests/campaign_browser.py
@@ -25,11 +34,12 @@ jobs:
         with:
           node-version: '22'
       - name: Install locked dependencies
+        id: npm_install
         run: npm ci --ignore-scripts
       - name: Audit production dependencies
         run: npm audit --omit=dev --audit-level=moderate
       - name: Test bundled headless Chromium
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.npm_install.outcome == 'success' && steps.chromium_install.outcome == 'success' }}
         env:
           RENDER_DEBUG: '1'
         run: npm test
